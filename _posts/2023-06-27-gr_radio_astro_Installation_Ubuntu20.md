@@ -7,7 +7,7 @@ tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Telescope Software Setup']
 ---
 
-This will install the spectrometer program *spectrometer_w_cal.grc* as well as other useful radio astronomy GNURadio programs onto a system using Ubuntu 20.04.
+Use this guide for an existing Ubuntu 20.04 system with GNU Radio 3.8. The frozen `gr38` tag preserves the original DSPIRA spectrometer and other astronomy programs. For a new installation, follow the [current DSPIRA guide](https://rail.wvu.edu/dspira/install-software/).
 
 Complete the following steps:
 
@@ -17,11 +17,11 @@ Complete the following steps:
    ```
       sudo apt install gnuradio gr-osmosdr airspy python3-h5py python3-ephem git cmake liborc-0.4-dev -y
    ```
-   3. To clone the repository: in the terminal, type and Enter: `git clone https://github.com/WVURAIL/gr-radio_astro.git`
+   3. In a folder that does not already contain a `gr-radio_astro` directory, run `git clone --branch gr38 https://github.com/WVURAIL/radio-research-software.git gr-radio_astro`
 
    4. Switch to the gr-radio_astro directory: `cd gr-radio_astro`
 
-   5. Switch to the gr-radio_astro 3.8 branch by typing: `git checkout gr38`
+   5. Run `git describe --tags --exact-match`. It should print `gr38`. Git may report a detached HEAD because the checkout uses a fixed tag.
 
    6. Make a build directory: `mkdir build`, and then move to it: `cd build`  
       
@@ -53,50 +53,9 @@ Complete the following steps:
          - In a terminal window type `gnuradio-companion`
          - Open the *spectrometer_w_cal.grc* program as follows: 
             
-           `File --> Open --> gr-radio_astros --> examples --> *spectrometer_w_cal.grc* `
-         - Plug an Airspy radio, with the LNA attached, into the USB port. Run the program by hitting the start triangle ("execute the flowgraph") on the menu bar at top. If no errors occur, you are all set!  
-   
-#### How to Update files from the gr-radio_astro gr38 Repository
+           `File --> Open --> gr-radio_astro --> examples --> DSPIRA --> spectrometer_w_cal.grc`
+         - Plug an Airspy radio, with the LNA attached, into the USB port. Run the program by hitting the start triangle ("execute the flowgraph") on the menu bar at top. If no errors occur, you are all set!
 
-   1. Open the terminal window.
-      
-   2. From your home directory (cd ), go to the gr-radio_astro folder: `cd gr-radio_astro`
-   
-   3. Type `git status`. Check the "On branch ..." statement at the top. You want to be in the gr38 branch. To get there, type `git checkout gr38`.
+#### Existing installations
 
-   4. If a warning message shows up about local changes made that could overwrite files, type `git stash`.
-
-   5. Type `git status` to check that you are "On branch gr38".
-
-   6. Type `git pull`. 
-      - If a warning message shows up about local changes made that could overwrite files, type `git stash`. 
-      - Then type `git pull` again.
-
-   7. Change to the `build` directory: `cd build`
-
-   8. Type `rm -rf *`. NOTE: Make sure you are in the `build` directory before typing `rm -rf *`!
-
-   9. Then run the following:
-         ```
-      cmake ..
-      sudo make
-      sudo make install
-      ```
-
-   10. The update is complete.
-
-   
-   **To Run the __spectrometer_w_cal.grc__ program in Gnuradio After Updating:**
-   
-   1. In a terminal window type `gnuradio-companion`.
-
-   2. Close any previous version of `spectrometer_w_cal.grc` that might be open in Gnuradio.
-   
-   3. Open the new version of `spectrometer_w_cal.grc` from the folder `/gr-radio_astro/examples/`
-            
-      - under `File` select `Open`; 
-      - Navigate to the` gr-radio_astro` folder.
-      - Under `examples` open `DSPIRA`; then select `spectrometer_w_cal.grc`.
-
-   4. Connect an Airspy SDR to a USB port, and start the program running (Hit the black triangle at the top middle ribbon bar.)
-         
+Back up your receiver settings and any customized flowgraphs. The `gr38` tag stays at the same revision, so there are no branch updates to pull. For a fresh build, use a separate source directory. Installing the build can replace previously installed files.
