@@ -59,7 +59,7 @@ The above video is a video of Kermit the frog singing the rainbow connention
 
 To add images to your post first upload your image to github by going to the link below  upload and commit an image to the the images directory: 
 
-[Upload image](https://github.com/WVURAIL/dspira-lessons/upload/master/images){: .button}
+[Upload image](https://github.com/WVURAIL/dspira-lessons/upload/main/images){: .button}
 
 Then add the following to the post you are editing
 ```
@@ -94,7 +94,7 @@ Enter the Lesson posts here
 </div>
 
 <div> Upload your saved file to the website by uploading and commiting on github.com: &nbsp;
- <a href="https://github.com/WVURAIL/dspira-lessons/upload/master/_posts" class = "button">Upload to Website</a>
+ <a href="https://github.com/WVURAIL/dspira-lessons/upload/main/_posts" class = "button">Upload to Website</a>
 </div>
 
 <script type="text/javascript">
