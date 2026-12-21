@@ -46,7 +46,7 @@ planetarium program [Stellarium Web Online](https://stellarium-web.org/) to help
 Stellarium is a great application for anyone wishing to look at the night sky, or for teachers wanting students to learn about the sky through an interactive experience.  
 If you get into the full DSPIRA Experience with making and using a Radio Horn Telescope, you would probably want to take the longer learning path to the more robust environment of the downloadable version (still currently free).  Watch the video for a DSPIRA opinion on Pros and Cons for each version.  
 
-###### > Video [Stellarium Web vs Download version](https://www.youtube.com/watch?v=uWdVQG93MO4&list=PLxSg3s3C3JCFns9MFgZ-1VWBV4Y346afq&index=5&t=0s) 
+###### > Video [Stellarium Web vs Download version](https://www.youtube.com/watch?v=uWdVQG93MO4) 
 
 ## 4. Introduction to Doppler Effect   
 There is not a DSPIRA generated activity for Doppler.  The next activity will require using the Doppler equation given in the activity, but the students should be 
