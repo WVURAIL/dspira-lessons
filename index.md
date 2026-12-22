@@ -61,7 +61,7 @@ All of our offerings are here:
 
 <hr>
 
-If you would like to contribute to your own radio astronomy lessons please [email us](mailto:pranav.sanghavi@mail.wvu.edu) and use this:
+If you would like to contribute to your own radio astronomy lessons please [email us](mailto:rail@wvu.edu) and use this:
 
 [New post]({{ site.baseurl}}/newpost/){: .button}
 
