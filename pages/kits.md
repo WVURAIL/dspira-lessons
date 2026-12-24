@@ -3,11 +3,13 @@ layout: page
 title: Request a telescope kit
 permalink: /kits/
 meta_description: "Request a DSPIRA receiver and amplifier kit by email. Learn what to include, which telescope parts you still need, and how to confirm availability."
-lead: Ask about a starter receiver and amplifier for your classroom or community project.
+lead: For teachers and community groups. Ask for a starter receiver and amplifier.
 ---
 
 Email [rail@wvu.edu](mailto:rail@wvu.edu?subject=DSPIRA%20kit%20request) to request a kit.
 Educators and community organizers can ask while supplies last.
+
+Building a telescope for yourself? [Receiver electronics]({{ '/categories/receiver-electronics/' | relative_url }}) lists the parts and suppliers.
 
 ## Include in your email
 

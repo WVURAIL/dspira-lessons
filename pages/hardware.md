@@ -1,21 +1,18 @@
 ---
 layout: page
-title: Build and maintain telescope hardware
+title: Amplifier
 permalink: /hardware/
-meta_description: "Build or maintain a DSPIRA radio telescope. Compare amplifier options, follow construction guides, and download schematics and fabrication files."
-lead: Choose your parts, follow the construction guides, or find the design files for your board.
+meta_description: "Make or change the DSPIRA amplifier. Compare amplifier options, follow the construction lesson, and download the schematic and fabrication files."
+lead: For people who make or change their own amplifier. Find the parts guide, the schematic and the design files.
 ---
 
-## Build your first telescope
+Every horn telescope needs a low-noise amplifier. It boosts the weak signal from the horn before the receiver. You can buy one or make ours.
 
-Start with [the complete parts overview]({{ '/BuildingHornTelescope_Overview' | relative_url }}).
-The [Horn construction module]({{ '/categories/horn-construction/' | relative_url }}) covers the antenna and stand.
-[Receiver electronics]({{ '/categories/receiver-electronics/' | relative_url }}) connects the amplifier, receiver, and computer.
+Building the whole telescope? Start with [Build a telescope]({{ '/start/' | relative_url }}). To buy an amplifier, compare the [amplifier options]({{ '/LNA' | relative_url }}).
 
 ## Choose an amplifier
 
-Compare [amplifier options]({{ '/LNA' | relative_url }}) before ordering parts.
-You can build the DSPIRA amplifier or choose a listed ready-made option.
+Build the DSPIRA amplifier or buy a ready-made one. Decide before you order parts.
 
 - [Build the DSPIRA amplifier]({{ '/DetailedLNAInstructions' | relative_url }}).
 - [Parts ordering guide (view PDF)]({{ '/assets/hardware/assembly/parts-guide-v4.pdf' | relative_url }}).
@@ -31,9 +28,9 @@ Use `fabrication/v3/` for the existing version 3 board.
 
 [Download hardware design files (ZIP)](https://github.com/WVURAIL/os_radio_astro_hw/archive/refs/heads/new-site.zip){: .btn .btn-wvu-blue}
 
-[LightWork technical guides]({{ site.lab_url }}/lightwork/) provide additional construction and measurement references.
+The [LightWork memos]({{ site.lab_url }}/lightwork/) report on amplifiers that others built and measured.
 
-<details markdown="1">
+<details class="mb-4" markdown="1">
 <summary>Earlier amplifier design notes</summary>
 
 These institute documents explain earlier choices. Component values, bias settings, and prices may differ from your board.
@@ -51,5 +48,5 @@ Submit board changes to [os_radio_astro_hw](https://github.com/WVURAIL/os_radio_
 Include the board revision, editable sources, fabrication outputs, and measurements.
 Use the [contribution guide]({{ '/newpost/' | relative_url }}) for classroom instructions.
 
-The [repository map]({{ '/repository-map/' | relative_url }}) explains previous names.
-The [software guide]({{ '/software/' | relative_url }}) covers telescope applications.
+[Parts and repositories]({{ '/repository-map/' | relative_url }}) explains previous names.
+[Telescope software]({{ '/software/' | relative_url }}) covers telescope applications.

@@ -14,7 +14,7 @@ equipment: "A browser for this controls reference. Following along requires the 
 preparation: "Complete software and receiver setup before using the controls. Read the separate calibration procedure before calibrating."
 ---
 
-The program used to run the telescope is a GNU Radio program called *calibrated-spectrometer.grc*. Get it from the [DSPIRA software guide]({{ '/software/' | relative_url }}). The *calibrated-spectrometer.grc* program has several features to make data collection with the horn telescope user-friendly. Each feature on the display is described below. Older videos call this program `spectrometer_w_cal.grc`.
+The program used to run the telescope is a GNU Radio program called *calibrated-spectrometer.grc*. Get it from [Telescope software]({{ '/software/' | relative_url }}). The *calibrated-spectrometer.grc* program has several features to make data collection with the horn telescope user-friendly. Each feature on the display is described below. Older videos call this program `spectrometer_w_cal.grc`.
 
 Set up the horn. Cable the LNA to the Airspy, then connect the Airspy to the computer's USB port.  Then open the calibrated-spectrometer.grc program in GNU Radio.
 [This video shows how to set up a horn and start the program.](#video-Oo28QCEZe_g)

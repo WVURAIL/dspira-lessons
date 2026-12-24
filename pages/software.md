@@ -1,15 +1,19 @@
 ---
 layout: page
-title: Set up telescope software
+title: Telescope software
 permalink: /software/
 meta_description: "Set up gr-rail, the software for DSPIRA telescopes. Find installation steps, programs, receiver settings, and the folder for your observations."
-lead: Check your computer and receiver before choosing an installation route or scheduling classroom observations.
+lead: For observers and programmers. Check your computer and receiver, then install gr-rail.
 ---
 
 ## Before you install
 
-The telescope programs are part of [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/new-site), our package for GNU Radio. It also has the blocks they use.
-You need GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04, and a compatible SDR receiver.
+What you need depends on what you want to do:
+
+- **Take the course:** [GNU Radio]({{ '/GNURadio_Installation' | relative_url }}) is enough for Labs 1 to 5. Lab 2 also needs a receiver and its driver.
+- **Use a telescope:** you need GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04, gr-rail, and a compatible SDR receiver.
+
+[gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/new-site) is our package for GNU Radio. It has the telescope programs and the blocks they use.
 
 Check your computer, receiver model, and GNU Radio version together.
 Installation success alone does not verify receiver operation or calibration. Test both with your own telescope before class.
@@ -76,5 +80,5 @@ For more on pulsars and fast radio bursts, see the [research notebooks and data]
 Changes to programs and blocks belong in [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/new-site).
 Include software versions, receiver details, and test results.
 
-The [repository map]({{ '/repository-map/' | relative_url }}) explains older addresses and releases.
-For physical designs, use the [hardware guide]({{ '/hardware/' | relative_url }}).
+[Parts and repositories]({{ '/repository-map/' | relative_url }}) explains older addresses and releases.
+For the amplifier's design files, see [Amplifier]({{ '/hardware/' | relative_url }}).

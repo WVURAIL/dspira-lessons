@@ -27,4 +27,4 @@ either the sky is odd or the telescope is, and it is worth knowing which.
 {% include youtube.html title="WVU SURE symposium: Testing the effectiveness of the DSPIRA radio telescope for public use" url="https://www.youtube.com/watch?v=LJhsqkWALcc" video="LJhsqkWALcc" %}
 </figure>
 
-Use this comparison to check your spectra while working through the [Observing]({{ '/categories/observing/' | relative_url }}) module.
+Use this comparison to check your spectra while working through the [Observing]({{ '/categories/observing/' | relative_url }}) topic.

@@ -15,7 +15,7 @@ preparation: "Use this optional historical route only for the matching environme
 ---
 
 This historical guide uses the `gr38` branch of gr-radio_astro. It keeps the older combined package and its application paths.
-For current software, use the [DSPIRA software guide]({{ '/software/' | relative_url }}).
+For current software, see [Telescope software]({{ '/software/' | relative_url }}).
 
 
 This installs *spectrometer_w_cal.grc* and other GNU Radio astronomy programs on Ubuntu 20.04.

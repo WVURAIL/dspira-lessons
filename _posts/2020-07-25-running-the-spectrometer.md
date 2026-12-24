@@ -41,7 +41,7 @@ The video [here](#video-Oo28QCEZe_g) explains how to set up the horn and make ad
       - Check the `prefix` variable before recording. It combines the output folder with an optional filename prefix.
 
         Current application downloads use your home folder and begin filenames with `spectrum_`.
-        Follow the [software guide]({{ '/software/#choose-where-observations-are-saved' | relative_url }}) to choose a folder with `DSPIRA_OUTPUT_DIR`.
+        Follow [Telescope software]({{ '/software/#choose-where-observations-are-saved' | relative_url }}) to choose a folder with `DSPIRA_OUTPUT_DIR`.
         Create that folder before launching GNU Radio Companion.
 
         You can also edit `prefix` directly. Enter an absolute path inside quotes, such as `"/home/jansky/horn_data/spectrum_"`.

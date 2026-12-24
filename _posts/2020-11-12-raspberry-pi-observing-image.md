@@ -11,13 +11,13 @@ keywords: ["Airspy", "SD card", "Mac", "Linux", "GNU Radio", "calibration"]
 meta_description: "Download and install the WVU RAIL radio astronomy operating system for Raspberry Pi. Prepare a compact computer to run a horn telescope."
 optional: true
 equipment: "A Raspberry Pi 4, power supply, and SD card of at least 16 GB. Also provide a computer and card reader."
-preparation: "This is an optional historical setup route. Review image compatibility, remote access, and the software guide before writing the card."
+preparation: "This is an optional historical setup route. Review image compatibility, remote access, and the Telescope software page before writing the card."
 ---
 
 ## Radio astronomy with the Raspberry Pi operating system {#radio-astronomy-with-raspberry-operating-system}
 ### Glen Langston, October 21, 2020 {#glen-langston--2020-october-21}
 
-**Historical setup:** The 2020 guide is retained below, but its original download link for `NsfSdr-20Aug31.img.xz` now returns "not found." For maintained installation options and compatibility information, start with the [software guide]({{ '/software/' | relative_url }}).
+**Historical setup:** The 2020 guide is retained below, but its original download link for `NsfSdr-20Aug31.img.xz` now returns "not found." For maintained installation options and compatibility information, start with [Telescope software]({{ '/software/' | relative_url }}).
 The programs in this guide, such as `NsfIntegrate24.py`, are now part of [gr-rail]({{ '/install-software/' | relative_url }}). [Their guide](https://github.com/WVURAIL/gr-radio_astro/blob/new-site/examples/nsf/README.md) explains how to start them, record and calibrate.
 
 [Download the illustrated guide (view PDF)]({{ site.baseurl }}/assets/lessons/software-setup/raspberry-pi-guide-2020.pdf){: .btn .btn-wvu-blue}

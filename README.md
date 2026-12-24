@@ -2,9 +2,11 @@
 
 How to build a horn radio telescope, set up its receiver and software, and detect hydrogen in the Milky Way.
 
-**Who it is for:** anyone who wants to build or use a horn telescope, such as a class, a club or a hobbyist. The parts cost several hundred dollars.
+**Who it is for:** classes, clubs and hobbyists who want to build or use a horn telescope. The parts cost a few hundred dollars, without the computer.
 
-**Where to read it:** [rail.wvu.edu/dspira/start](https://rail.wvu.edu/dspira/start/#build) puts the lessons in order. Come here to change one, or to add your own.
+**Where to read it:** [Build a telescope](https://rail.wvu.edu/dspira/start/) puts the lessons in order. Come here to change one, or to add your own.
+
+**Related:** the software in [gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/tree/new-site) records the data, and [os_radio_astro_hw](https://github.com/WVURAIL/os_radio_astro_hw/tree/new-site) has the design of the amplifier. The course and some classroom activities use these lessons.
 
 John Makous, Howard Chun and Pranav Sanghavi wrote most of these lessons, from 2020 on.
 
@@ -21,20 +23,20 @@ John Makous, Howard Chun and Pranav Sanghavi wrote most of these lessons, from 2
 
 ## Which repository do you need?
 
-The lab's telescope projects are in eight repositories, one for each purpose:
+Each part of the lab's telescope projects has a page on the website and a repository:
 
-| You want to | Repository |
-| --- | --- |
-| Teach a class with ready activities and worksheets | [cra](https://github.com/WVURAIL/cra/tree/new-site) |
-| Take the whole course, from signals to observations | [dspira](https://github.com/WVURAIL/dspira/tree/new-site) |
-| Build a horn telescope and observe with it | **This one** |
-| Run the telescope software, or use its GNU Radio blocks | [gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/tree/new-site), where the package is called gr-rail |
-| Make the telescope's amplifier | [os_radio_astro_hw](https://github.com/WVURAIL/os_radio_astro_hw/tree/new-site) |
-| Read what other telescope builders made and measured | [lightwork](https://github.com/WVURAIL/lightwork/tree/new-site) |
-| See how a search for pulsars works | [gr-transient](https://github.com/WVURAIL/gr-transient/tree/new-site) |
-| Change the website itself | [rail.wvu.github.io](https://github.com/WVURAIL/rail.wvu.github.io) |
+| You want to | On the website | Repository |
+| --- | --- | --- |
+| Teach a class with ready activities and worksheets | [For teachers](https://rail.wvu.edu/dspira/teach/) | [cra](https://github.com/WVURAIL/cra/tree/new-site) |
+| Learn the subject, from signals to observations | [Course](https://rail.wvu.edu/dspira/course/) | [dspira](https://github.com/WVURAIL/dspira/tree/new-site) |
+| Build a horn telescope and observe with it | [Build a telescope](https://rail.wvu.edu/dspira/start/) | **This one** |
+| Run the telescope software, or use its GNU Radio blocks | [Telescope software](https://rail.wvu.edu/dspira/software/) | [gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/tree/new-site), where the package is called gr-rail |
+| Make the telescope's amplifier | [Amplifier](https://rail.wvu.edu/dspira/hardware/) | [os_radio_astro_hw](https://github.com/WVURAIL/os_radio_astro_hw/tree/new-site) |
+| Read what other telescope builders made and measured | [LightWork memos](https://rail.wvu.edu/lightwork/) | [lightwork](https://github.com/WVURAIL/lightwork/tree/new-site) |
+| See how a search for pulsars works | [Pulsar search](https://rail.wvu.edu/dspira/research-examples/) | [gr-transient](https://github.com/WVURAIL/gr-transient/tree/new-site) |
+| Change the website itself | [rail.wvu.edu](https://rail.wvu.edu/) | [rail.wvu.github.io](https://github.com/WVURAIL/rail.wvu.github.io) |
 
-[This chart](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/.github/REPOSITORIES.md) shows how they are related.
+[This picture](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/.github/REPOSITORIES.md) shows how they fit together.
 
 ## Two versions
 
@@ -49,7 +51,7 @@ Never merge one into the other.
 2. A check builds the whole website with your change.
 3. After the merge, the page is online within a day.
 
-You do not need GitHub for this. You can email a correction or a draft to rail@wvu.edu.
+You do not need a GitHub account for this. You can email a correction or a draft to rail@wvu.edu.
 
 To work on your own computer, download only this branch:
 

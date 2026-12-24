@@ -10,7 +10,7 @@ order: 1
 keywords: ["Ubuntu", "Linux", "laptop", "Raspberry Pi"]
 meta_description: "Choose a computer and software for the DSPIRA horn spectrometer. Find setup guidance for laptops, desktop computers, and Raspberry Pi."
 equipment: "A computer for comparing installation routes. USB and Raspberry Pi routes require the additional storage and hardware described below."
-preparation: "Choose one route for your computer and receiver. Check the current software guide before using historical installation instructions."
+preparation: "Choose one route for your computer and receiver. Check the Telescope software page before using historical installation instructions."
 ---
 
 Choose a computer and installation route that match your receiver.
@@ -32,7 +32,7 @@ These images may contain older application files. Check receiver settings and re
 ## Install on an Ubuntu computer
 
 Follow the [software installation steps]({{ site.baseurl }}/BuildingHorn_SoftwareInfo) to install GNU Radio and gr-rail, which has the telescope programs and their blocks.
-Review receiver support through the [software guide]({{ '/software/' | relative_url }}).
+Review receiver support through [Telescope software]({{ '/software/' | relative_url }}).
 Check the Ubuntu and GNU Radio versions expected by each instruction page.
 
 Installing or repartitioning an operating system requires preparation and permission on school computers.

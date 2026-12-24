@@ -66,7 +66,7 @@ Before you observe, set up [your receiver]({{ '/Spectrometer_sourceblock_setting
 
 ## Glen Langston's programs {#nsf-programs}
 
-The [LightWork memos]({{ site.lab_url }}/lightwork/) describe Glen Langston's programs, such as `NsfIntegrate24.py`.
+Some [LightWork memos]({{ site.lab_url }}/lightwork/) use Glen Langston's programs, such as `NsfIntegrate24.py`.
 They record hydrogen spectra and detect events such as cosmic rays.
 Their [guide](https://github.com/WVURAIL/gr-radio_astro/blob/new-site/examples/nsf/README.md) shows which one fits your receiver and how to start it.
 

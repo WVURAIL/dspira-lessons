@@ -28,9 +28,9 @@ preparation: "Choose one horn design. These alternatives are not additional requ
 {% include youtube.html title="Baby DSPIRA horn: Build the stand (7 videos)" url="https://www.youtube.com/watch?v=4BF127FBzqw&amp;list=PLdlt-AkcfiL0" video="4BF127FBzqw" next="JKTL9qG2r6o,bf2NUYaaa6k,lBF6Rum36YM,7OibDblfJWw,VQFR7wOHlFU,qPeNuHL7Aeg" %}
 </figure>
 
-*  [Radio telescope base construction guide (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-021-r6.pdf) - Instructions for building a radio horn telescope similar in design to the DSPIRA horn.
+*  [Cone horn, LightWork Memo 35 (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-035-r6.pdf) and [its base, Memo 36 (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-036-r7.pdf).
 
-*  [Cone horn construction (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-022-r14.pdf) - Instructions for building a cylindrical radio horn with a cylindrical can.
+*  Earlier LightWork guides, from 2018 and 2020: [a wooden base, Memo 21 (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-021-r6.pdf) and [a cone horn, Memo 22 (view PDF)](https://rail.wvu.edu/lightwork/memos/memo-022-r14.pdf). For a new cone horn, use Memos 35 and 36.
 
 
 For software setup, use the [installation guide]({{ '/install-software/' | relative_url }}) or [bootable images]({{ '/Install_Ubuntu_spectrometer_onFlashdrive' | relative_url }}).

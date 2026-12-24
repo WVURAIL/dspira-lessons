@@ -1,4 +1,5 @@
 ---
+before_next_lab: "After you build the telescope"
 permalink: /BuildingHornTelescope_Overview
 layout: post
 date:  2020-07-25
@@ -31,7 +32,7 @@ Why does the horn have these dimensions? How do they relate to observing the 21 
       * Next best option: [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee](https://gpio.com/products/hydrogen-line-lna-with-bias-tee) 
       * Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html). This module combines a SAW filter and cascaded low-noise amplifiers for hydrogen line observations.
 
-   - an Airspy software-defined radio: [Airspy R2](https://airspy.com/airspy-r2/) 
+   - a software-defined radio. We prefer the [Airspy R2](https://airspy.com/airspy-r2/). [SDR options]({{ '/SDR' | relative_url }}) lists others, including the RTL-SDR.
 
    - A coaxial cable (SMA male to SMA male, such as LMR-240) is needed to connect the LNA to the SDR.
 
@@ -41,7 +42,7 @@ Why does the horn have these dimensions? How do they relate to observing the 21 
 
          + install GNU Radio 3.10
 
-         + get *calibrated-spectrometer.grc* from the [DSPIRA software guide]({{ '/software/' | relative_url }})
+         + get *calibrated-spectrometer.grc* from [Telescope software]({{ '/software/' | relative_url }})
 
 
       * other computers: review the [computer and software options]({{ site.baseurl }}/HornOperation_computerSystems). Check hardware compatibility before choosing a bootable image.

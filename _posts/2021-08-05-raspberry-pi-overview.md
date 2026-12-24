@@ -63,7 +63,7 @@ Use the sections below to choose an operating system, install Ubuntu, and set up
 
 1. Ubuntu for Raspberry Pi [More about Ubuntu on the Raspberry Pi](https://ubuntu.com/download/raspberry-pi)
 
-This historical setup guide describes older GNU Radio versions. For the current programs and blocks, use the [software guide]({{ '/software/' | relative_url }}).
+This historical setup guide describes older GNU Radio versions. For the current programs and blocks, see [Telescope software]({{ '/software/' | relative_url }}).
 
 ### Installing Ubuntu on Raspberry Pi
 #### Prerequisites
