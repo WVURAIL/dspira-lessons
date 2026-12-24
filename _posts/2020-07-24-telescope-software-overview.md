@@ -13,6 +13,8 @@ equipment: "A computer with internet access. Removable storage is needed only fo
 preparation: "Choose one installation route for your computer. Read the software compatibility guide before changing an existing system."
 ---
 
+These steps install the software on your own computer. To use a bootable USB drive or a Raspberry Pi instead, see [the other routes]({{ site.baseurl }}/HornOperation_computerSystems).
+
 Complete the following steps as needed:
 
 A. [**Install Ubuntu 22.04**]({{ site.baseurl }}/Ubuntu_Installation) - Partition a hard drive and install Ubuntu 22.04 alongside Windows

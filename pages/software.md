@@ -22,8 +22,8 @@ Email [rail@wvu.edu](mailto:rail@wvu.edu) with your operating system, GNU Radio 
 
 ## Prepare a single-horn spectrometer
 
-1. Review [computer requirements]({{ '/HornOperation_computerSystems' | relative_url }}).
-2. Choose [an installation route]({{ '/BuildingHorn_SoftwareInfo' | relative_url }}) appropriate for your computer.
+1. [Choose a computer and an installation route]({{ '/HornOperation_computerSystems' | relative_url }}): an Ubuntu computer, a bootable USB drive or a Raspberry Pi.
+2. On an Ubuntu computer, follow [the installation steps]({{ '/BuildingHorn_SoftwareInfo' | relative_url }}).
 3. [Install gr-rail]({{ '/install-software/' | relative_url }}) and the packages it needs.
 4. Open `examples/dspira/spectrometry/calibrated-spectrometer.grc` from your `gr-rail` folder.
 5. Set [your receiver source block]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and follow [the running instructions]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
