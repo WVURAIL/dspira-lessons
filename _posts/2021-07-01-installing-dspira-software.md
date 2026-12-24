@@ -13,7 +13,7 @@ equipment: "An Ubuntu computer with internet access, installation permissions, a
 preparation: "Identify your receiver first. Before an update, save copies of the settings and flowgraphs you changed."
 ---
 
-[gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail) is our package for GNU Radio. It holds the telescope programs and the blocks they use.
+[gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/new-site) is our package for GNU Radio. It holds the telescope programs and the blocks they use.
 These steps are for GNU Radio 3.10 on Ubuntu 22.04, 24.04 or 26.04.
 If you have `dspira-software` or `lightwork-software`, [uninstall it first](#older-packages).
 
@@ -26,14 +26,14 @@ sudo apt-get update
 sudo apt-get install gnuradio-dev gr-osmosdr airspy cmake build-essential git python3-ephem python3-h5py python3-matplotlib python3-yaml
 ```
 
-LimeSDR and SDRplay receivers need [their own drivers](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/docs/receivers.md) as well, and so do Glen Langston's programs for the PlutoSDR.
+LimeSDR and SDRplay receivers need [their own drivers](https://github.com/WVURAIL/gr-radio_astro/blob/new-site/docs/receivers.md) as well, and so do Glen Langston's programs for the PlutoSDR.
 
 ## Install gr-rail
 
 Download, build, test and install it:
 
 ```sh
-git clone --branch gr-rail --single-branch https://github.com/WVURAIL/gr-radio_astro.git gr-rail
+git clone --branch new-site --single-branch https://github.com/WVURAIL/gr-radio_astro.git gr-rail
 cd gr-rail
 cmake -S . -B build -DPYTHON_EXECUTABLE=/usr/bin/python3
 cmake --build build
@@ -60,7 +60,7 @@ The programs are in your `gr-rail` folder:
 
 Open a `.grc` file in GNU Radio Companion.
 Companion lists our blocks under **RAIL**, in the groups Averaging, Calibration, Detection, Math, Pulsars and Recording.
-The [block guide](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/docs/blocks.md) says what each block does.
+The [block guide](https://github.com/WVURAIL/gr-radio_astro/blob/new-site/docs/blocks.md) says what each block does.
 
 Before you observe, set up [your receiver]({{ '/Spectrometer_sourceblock_settings' | relative_url }}) and [the folder for your data]({{ '/HornOperation_runningSpectrometer' | relative_url }}).
 
@@ -68,24 +68,25 @@ Before you observe, set up [your receiver]({{ '/Spectrometer_sourceblock_setting
 
 The [LightWork memos]({{ site.lab_url }}/lightwork/) describe Glen Langston's programs, such as `NsfIntegrate24.py`.
 They record hydrogen spectra and detect events such as cosmic rays.
-Their [guide](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/nsf/README.md) shows which one fits your receiver and how to start it.
+Their [guide](https://github.com/WVURAIL/gr-radio_astro/blob/new-site/examples/nsf/README.md) shows which one fits your receiver and how to start it.
 
 ## Update gr-rail
 
 1. Save copies of files you changed in the `gr-rail` folder. The next step undoes your changes there.
 2. In that folder, run `git restore .` and then `git pull --ff-only`.
-   If Git asks for a username, your copy came from an address that no longer exists. Move it to the new one:
+   If Git asks for a username or says that it `couldn't find remote ref`, your copy came from an address that no longer exists. Move it to the new one:
 
    ```sh
    git remote set-url origin https://github.com/WVURAIL/gr-radio_astro.git
-   git fetch origin gr-rail
-   git switch -c gr-rail --track origin/gr-rail
+   git remote set-branches origin new-site
+   git fetch origin
+   git switch -c new-site --track origin/new-site
    ```
 
 3. Repeat the `apt-get install` command above. A new version can need more packages.
 4. Repeat the commands above from the first `cmake` to the end.
 
-If you use Glen Langston's programs, [update your copy of them](https://github.com/WVURAIL/gr-radio_astro/blob/gr-rail/examples/nsf/README.md#update-your-copy) as well.
+If you use Glen Langston's programs, [update your copy of them](https://github.com/WVURAIL/gr-radio_astro/blob/new-site/examples/nsf/README.md#update-your-copy) as well.
 
 ## Older packages
 

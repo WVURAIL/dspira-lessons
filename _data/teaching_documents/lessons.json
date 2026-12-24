@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Horn construction",
+    "documents": [
+      {
+        "title": "Horn telescope cradle assembly",
+        "pdf": "/assets/lessons/horn-construction/cradle-assembly-2021.pdf",
+        "editable": "/assets/lessons/horn-construction/cradle-assembly-2021.docx",
+        "format": "Word"
+      },
+      {
+        "title": "Horn and can assembly",
+        "pdf": "/assets/lessons/horn-construction/horn-and-can-assembly-2021.pdf",
+        "editable": "/assets/lessons/horn-construction/horn-and-can-assembly-2021.docx",
+        "format": "Word"
+      },
+      {
+        "title": "Horn design",
+        "pdf": "/assets/lessons/horn-construction/horn-design.pdf",
+        "editable": "/assets/lessons/horn-construction/horn-design.pptx",
+        "format": "PowerPoint"
+      },
+      {
+        "title": "Mini horn telescope construction and operation",
+        "pdf": "/assets/lessons/horn-construction/mini-horn-construction.pdf",
+        "editable": "/assets/lessons/horn-construction/mini-horn-construction.docx",
+        "format": "Word"
+      },
+      {
+        "title": "Horn telescope stand assembly",
+        "pdf": "/assets/lessons/horn-construction/stand-assembly-2021.pdf",
+        "editable": "/assets/lessons/horn-construction/stand-assembly-2021.docx",
+        "format": "Word"
+      }
+    ]
+  },
+  {
+    "title": "Software setup",
+    "documents": [
+      {
+        "title": "Understanding Ubuntu",
+        "pdf": "/assets/lessons/software-setup/understanding-ubuntu.pdf",
+        "editable": "/assets/lessons/software-setup/understanding-ubuntu.docx",
+        "format": "Word"
+      },
+      {
+        "title": "Raspberry Pi radio astronomy guide 2020",
+        "pdf": "/assets/lessons/software-setup/raspberry-pi-guide-2020.pdf",
+        "editable": "/assets/lessons/software-setup/raspberry-pi-guide-2020.docx",
+        "format": "Word"
+      }
+    ]
+  },
+  {
+    "title": "Telescope research",
+    "documents": [
+      {
+        "title": "Telescope public use study report",
+        "pdf": "/assets/lessons/telescope-research/public-use-report.pdf",
+        "editable": "/assets/lessons/telescope-research/public-use-report.docx",
+        "format": "Word"
+      }
+    ]
+  }
+]
