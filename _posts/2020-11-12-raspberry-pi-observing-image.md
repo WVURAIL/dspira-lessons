@@ -227,6 +227,8 @@ Appendix Figure 2: Close-up of the GPIO Labs amplifier, the input feed probe and
 
 Appendix Figure 3: I created a 3D-printed ruler for measuring and cutting 5 cm of the silver wire.  A hole in the centimeter ruler holds the wire when it is being cut. The ruler is 8 cm long, matching the distance from the horn's end to the feed probe hole.
 
+**Safety:** Wear safety glasses when you cut the wire and when you solder. Solder near an open window or a fan that pulls the smoke away from your face. Many solders contain lead, so wash your hands with soap afterward and before you eat.
+
 The soldering is about as easy as can be, if you’ve got a stand to clamp the parts.   The wire should be held with paper to keep from heating up the stand while soldering.
 
 Appendix Figure 4: Left shows the SMA connector and wire before soldering.  After soldering the feed probe is held by the SMA connector bolted to the horn. The first 50 readers who email me can receive a soldered feed probe. Contact: glen.i.langston@gmail.com

@@ -16,6 +16,8 @@ preparation: "Choose one horn design. These alternatives are not additional requ
 
 *  The __Baby DSPIRA horn__ is a smaller version of the standard DSPIRA horn. Find instructions in this [mini-horn construction guide (view PDF)]({{ site.baseurl }}/assets/lessons/horn-construction/mini-horn-construction.pdf) and the videos below, which cover the [horn](#video-baby-horn), [can receiver](#video-baby-can), and [stand](#video-baby-stand). The design includes a cradle and stand. It uses the same components and software as the standard horn. It is easy to use and good for demonstrations.
 
+**Safety:** Wear safety glasses when you cut, saw, drill, or solder. Solder near an open window or a fan that pulls the smoke away from your face. Many solders contain lead, so wash your hands with soap afterward and before you eat.
+
 <figure class="lesson-video" id="video-baby-horn">
 {% include youtube.html title="Baby DSPIRA horn: Build the horn (6 videos)" url="https://www.youtube.com/watch?v=Tc9z1KCKu8A&amp;list=PLThYwz3Wxeyk" video="Tc9z1KCKu8A" next="gsbuIpDGPuE,4HouEAYClYY,Xmzjvq1dJ9g,hJKJDVbuI-0,eJpyNwXntd0" %}
 </figure>

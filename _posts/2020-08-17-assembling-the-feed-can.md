@@ -29,6 +29,8 @@ You will also need:
 - A smooth-edge can opener, a drill with a 1/4-inch bit, and a wooden support block.
 - Aluminum foil tape and tweezers or needle-nose pliers.
 
+**Safety:** Wear safety glasses when you cut, drill, or solder. Solder near an open window or a fan that pulls the smoke away from your face. Many solders contain lead, so wash your hands with soap afterward and before you eat.
+
 On this page: [Make the probe](#making-the-feedthrough-antenna), [prepare the can](#preparing-the-can),
 and [attach the antenna](#attaching-the-feedthrough-antenna).
 

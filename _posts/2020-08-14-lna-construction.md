@@ -13,6 +13,8 @@ equipment: "The LNA parts list, circuit board, components, soldering tools, and 
 preparation: "Use this route when building an amplifier. Review soldering steps and arrange appropriate tools and supervision before assembly."
 ---
 
+**Safety:** Wear safety glasses when you solder. Work near an open window or a fan that pulls the smoke away from your face. Many solders contain lead, so wash your hands with soap afterward and before you eat.
+
 ## First: Order the components of the LNA
 
 1. View the [parts ordering guide (view PDF)]({{ '/assets/hardware/assembly/parts-guide-v4.pdf' | relative_url }}). It lists the components and suppliers.
