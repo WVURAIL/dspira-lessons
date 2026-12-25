@@ -11,13 +11,13 @@ Raspberry Pi's are inexpensive and the more modern Pi's are powerful enough to k
 
 
   - [Supported Raspberry Pi Devices](#supported-raspberry-pi-devices)
-  - [Installing Ubuntu image with radio astronomy preinstalled  on a Raspberry Pi](#installing-ubuntu-image-with-radio-astronomy-preinstalled-on-a-raspberry-pi)
+  - [Installing Ubuntu image with radio astronomy preinstalled  on a Raspberry Pi](#installing-ubuntu-image-with-radio-astronomy-preinstalled--on-a-raspberry-pi)
   - [Operating system requirement](#operating-system-requirement)
   - [Installing Ubuntu on Raspberry Pi](#installing-ubuntu-on-raspberry-pi)
     - [Prerequisites](#prerequisites)
-  - [Post Installation actions:](#post-installation-actions)
+  - [Post Installation actions:](#post-os-installation-actions)
     - [Interacting with the Raspberry Pi](#interacting-with-the-raspberry-pi)
-  - [Installing gr-radio_astro](#installing-gr-radioastro-installing-gr-radioastro-sitebaseurl-grradioastroinstallationtarget%22blank%22)
+  - [Installing gr-radio_astro](#installing-gr-radio_astro-installing-gr-radio_astro)
 
 
 # Supported Raspberry Pi Devices
@@ -78,7 +78,7 @@ _NOTE_: Firstly, for Ubuntu desktop a monitor and mouse and keyboard is required
    5. If the determined IP address is `<IP address>` then in the terminal type `ssh -Y pi@<IP address>`
    6. More info on SSH [here](https://www.raspberrypi.org/documentation/remote-access/ssh/){:target="_blank"}
 3. Using PuTTy on Windows: 
-   1. [Download PuTTy](https://www.putty.org){:target="_blank"}.
+   1. [Download PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/){:target="_blank"}.
    2. Add IP address in the hostname field.
 4. Using VNC: More info [here](https://www.raspberrypi.org/documentation/remote-access/vnc/README.md){:target="_blank"} 
     

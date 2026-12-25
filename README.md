@@ -13,13 +13,19 @@ git clone https://github.com/WVURAIL/dspira-lessons
 cd dspira-lessons
 ```
 
+Install Ruby 3.0 or newer, its headers, Bundler and a compiler. On Debian and Ubuntu:
+
+```sh
+sudo apt install ruby-dev bundler build-essential libssl-dev zlib1g-dev
+```
+
 Configure a virtual environment:
 
 ```sh
 bundler config set --local path 'vendor'
 ```
 
-Install dependencies and serve. Make sure you have Ruby headers installed (the `ruby-dev` package on Debian).
+Install dependencies and serve:
 
 ```sh
 bundle install
