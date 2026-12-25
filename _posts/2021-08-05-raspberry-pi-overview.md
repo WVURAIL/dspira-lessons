@@ -108,7 +108,7 @@ Notes: run `volk_profile` after installing everything to make sure GNU Radio is 
 
 ## Glen Langston's guide from 2020 {#guide-from-2020}
 
-This guide describes a Raspberry Pi system image for horn telescopes. That image can no longer be downloaded, but the guide is still useful for choosing amplifiers, making the probe, calibrating, and setting the clock by GPS.
+This guide describes a Raspberry Pi system image for horn telescopes. That image can no longer be downloaded, but the guide is still useful for choosing amplifiers, making the probe, calibrating, and setting the clock by GPS. If you still run that image, change its login password with `passwd` and set a VNC password before you connect it to a school or campus network: the guide prints the login password, and the image starts VNC without one.
 Its programs, such as `NsfIntegrate24.py`, are now in [gr-radio_astro]({{ '/install-software/' | relative_url }}#nsf-programs).
 
 [Glen Langston's Raspberry Pi guide, 2020 (view PDF)]({{ site.baseurl }}/assets/lessons/software-setup/raspberry-pi-guide-2020.pdf){: .btn .btn-wvu-blue}
