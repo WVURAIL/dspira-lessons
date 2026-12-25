@@ -61,7 +61,7 @@ All of our offerings are here:
 
 <hr>
 
-If you would like to contribute to your own radio astronomy lessons please [email us](mailto:pranav.sanghavi@mail.wvu.edu) and use this:
+If you would like to contribute to your own radio astronomy lessons please [email us](mailto:rail@wvu.edu) and use this:
 
 [New post]({{ site.baseurl}}/newpost/){: .button}
 
@@ -85,5 +85,5 @@ This series is intended to encourage the public in the United States, and throug
 
 If you are an educator or a community organizer enthusiastic about radio astornomy and are slowed down by access to equipment such as SDR dongles and 21cm LNAs you can fill out the following form to request a starter kit. We can ship them to you until supplies last. Please fill within the form your shipment details and your tentative plans or the work you have conducted with your students/community. 
 
-[Form to Request a Radio telescope](https://forms.gle/qLDGCD8CXNvGo9hS6){: .button}
+[Form to Request a Radio telescope](https://rail.wvu.edu/dspira/kits/){: .button}
 
