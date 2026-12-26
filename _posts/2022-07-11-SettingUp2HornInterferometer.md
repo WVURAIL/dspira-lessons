@@ -47,9 +47,9 @@ These are instructions for how to set up and run a 2 horn interferometer using a
 
    2. Schematic Diagram and photo of the electrical connections
 
-        ![electrical connection schematic](https://github.com/WVURAIL/dspira-lessons/blob/master/FilesUploaded/Interferometer_electrical_schematic.png)
+        ![electrical connection schematic]({{ site.baseurl }}/FilesUploaded/Interferometer_electrical_schematic.png)
 
-        ![electrical connection photo](https://github.com/WVURAIL/dspira-lessons/blob/master/FilesUploaded/interferometer_electrical_connections_photo.png)
+        ![electrical connection photo]({{ site.baseurl }}/FilesUploaded/interferometer_electrical_connections_photo.png)
       
       
    3. Setting up the horns
