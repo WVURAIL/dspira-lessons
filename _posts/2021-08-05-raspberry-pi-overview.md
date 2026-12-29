@@ -26,7 +26,7 @@ Raspberry Pis are inexpensive. Newer models can handle the GNU Radio signal proc
     - [After installing the OS](#post-os-installation-actions)
       - [Interacting with the Raspberry Pi](#interacting-with-the-raspberry-pi)
       - [Installing gr-radio_astro](#installing-dspira-software)
-  - [Glen Langston's guide from 2020](#guide-from-2020)
+  - [Glen Langston's guide from 2021](#guide-from-2021)
 
 
 ## Supported Raspberry Pi devices
@@ -106,9 +106,9 @@ This historical setup guide describes older GNU Radio versions. For the current 
 
 Notes: run `volk_profile` after installing everything to make sure GNU Radio is optimized to work on your device.
 
-## Glen Langston's guide from 2020 {#guide-from-2020}
+## Glen Langston's guide from 2021 {#guide-from-2021}
 
-This guide describes a Raspberry Pi system image for horn telescopes. That image can no longer be downloaded, but the guide is still useful for choosing amplifiers, making the probe, calibrating, and setting the clock by GPS. If you still run that image, change its login password with `passwd` and set a VNC password before you connect it to a school or campus network: the guide prints the login password, and the image starts VNC without one.
+This guide describes a Raspberry Pi system image for horn telescopes. The guide's direct link to that image no longer works, but the guide is still useful for choosing amplifiers, making the probe, calibrating, and setting the clock by GPS. If you still run that image, change its login password with `passwd` and set a VNC password before you connect it to a school or campus network: the guide prints the login password, and the image starts VNC without one.
 Its programs, such as `NsfIntegrate24.py`, are now in [gr-radio_astro]({{ '/install-software/' | relative_url }}#nsf-programs).
 
-[Glen Langston's Raspberry Pi guide, 2020 (view PDF)]({{ site.baseurl }}/assets/lessons/software-setup/raspberry-pi-guide-2020.pdf){: .btn .btn-wvu-blue}
+[Glen Langston's Raspberry Pi guide, 2021 (view PDF)]({{ site.baseurl }}/assets/lessons/software-setup/raspberry-pi-guide-2021.pdf){: .btn .btn-wvu-blue}
