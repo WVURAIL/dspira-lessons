@@ -13,7 +13,7 @@ A horn telescope consists of 3 major parts: the antenna, the support stand, and 
 
 {picture to come}
 
-Below we present descriptions of the different parts with links to details how to purchase the parts and how to assemble them.
+Below we present descriptions of the different parts with links to details on how to purchase the parts and how to assemble them.
 
 ## The Antenna
     
@@ -29,8 +29,8 @@ Some options for obtaining a low noise amplifier include the following. All of t
 
     The total cost for the parts of this circuit is approximately $30.
 
-+ Next best option: [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee](https://gpio.com/products/hydrogen-line-lna-with-bias-tee); $54.
-+ Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html) - Premium SAW Filter & Cascaded Ultra-Low Noise Amplifier (LNA) Module for Hydrogen Line (21cm) Applications; $44.95.
++ Next best option: [Low Noise Amplifier Filtered Hydrogen Line 1420 MHz LNA *32 dB* Gain LNA with Bias Tee](https://gpio.com/products/hydrogen-line-lna-with-bias-tee); $90 in December 2026.
++ Next best option: [Nooelec SAWbird+ H1](https://www.nooelec.com/store/sdr/sdr-addons/sawbird-h1.html) - Premium SAW Filter & Cascaded Ultra-Low Noise Amplifier (LNA) Module for Hydrogen Line (21cm) Applications; $49.95 in December 2026.
 
 
 
@@ -46,11 +46,11 @@ The cost of the parts is under $50.
   
 ## The Back-end Electronics
 
-The radio signals detected by the horn telescope are digitized by a **software defined radio** (SDR) and then processed by a digital signaling processing software.
+The radio signals detected by the horn telescope are digitized by a **software defined radio** (SDR) and then processed by a digital signal processing software.
 
 The SDR we prefer is the [Airspy R2](https://airspy.com/airspy-r2), $169. This operates with a 10 MHz bandwidth and is the SDR that the DSPIRA software is coded for.
 
-A less expensive option is the [Airspy Mini](https://airspy.com/airspy-r2), $99. It operates with a 6 MHz bandwidth. Only a minor adjustment to the software is needed if this SDR is used. Contact us for more information about the changes that would need to be done.
+A less expensive option is the [Airspy Mini](https://airspy.com/airspy-mini/), $99. It operates with a 6 MHz bandwidth. Only a minor adjustment to the software is needed if this SDR is used. Contact us for more information about the changes that would need to be done.
 
 A [coaxial cable](https://www.coaxrf.com/shop/1-rf-coaxial-cables/times-microwave-lmr240/sma-male-times-microwave-lmr240/lmr240-sma-male-to-sma-male-coaxial-rf-pigtail-cable/) is needed to connect the LNA to the SDR. Refer to the diagram above. Typically a 10 ft length is adequate, but any length up to 25 ft should work fine.
 

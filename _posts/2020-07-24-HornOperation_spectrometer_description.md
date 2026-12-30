@@ -9,7 +9,7 @@ categories: ['Telescope Operation']
 
 The program used to run the telescope is a Gnuradio program called *spectrometer_w_cal.grc*. It is available from the WVURAIL/gr-radio_astro repository in Github. The *spectrometer_w_cal.grc* program has several features to make data collection with the horn telescope user-friendly. Each feature on the display is described below.
 
-Set up the horn and connect the LNA to the Airspy with a cable, and the Airspy to the computer USB.  Then open the spectrum_w_cal.grc program in Gnuradio. 
+Set up the horn and connect the LNA to the Airspy with a cable, and the Airspy to the computer USB.  Then open the spectrometer_w_cal.grc program in Gnuradio. 
 [This video shows how to set up a horn and start the program.](https://youtu.be/Oo28QCEZe_g) 
 
 You can also watch [this video](https://youtu.be/50B2Uv-SoDY), which describes these user interface features in detail.
@@ -22,7 +22,7 @@ You can also watch [this video](https://youtu.be/50B2Uv-SoDY), which describes t
 
         - **Spectrum** graph – shows the signal vs. frequency spectrum, which is the primary focus of our investigations with a radio telescope.
 
-        - **System Heartbeat** – This is actually a histogram of signals being detected. During normal, this display should continuously jump up and down during a run. As long as its “beating,” things are good. If this graph looks frozen, then the program has probably stopped running, and you will need to restart the program.
+        - **System Heartbeat** – This is actually a histogram of signals being detected. During normal operation, this display should continuously jump up and down during a run. As long as it is “beating,” things are good. If this graph looks frozen, then the program has probably stopped running, and you will need to restart the program.
 
 
 
@@ -34,7 +34,7 @@ You can also watch [this video](https://youtu.be/50B2Uv-SoDY), which describes t
 
         - **_hot calibration_** - Select when pointing the telescope at the “hot” source (the ground) during the calibration procedure.
 
-        - **_cold calibration_** - Select when pointing the telescope at the “hot” source (the ground) during the calibration procedure.
+        - **_cold calibration_** - Select when pointing the telescope at the “cold” source (the sky) during the calibration procedure.
 
         - **_unfiltered spectrum with no calibration_** - the raw spectrum collected is displayed with no changes made to it.
 

@@ -27,7 +27,7 @@ This is an introductory activity to get the students to dig around the internet 
 ###### > Click for link to [Intro to the EM Spectrum](https://drive.google.com/file/d/1iS-GHQtLvbfvYz1GLT67Ofp9SjeH1XYB/view?usp=sharing) Student Activity Document
 
 ### Intro Video to the Importance of Spectroscopy 
-_To get to main point, go to time 7:13 on the video_ 
+_To get to the main point, go to time 7:13 on the video_ 
 
 https://www.youtube.com/watch?v=jjy-eqWM38g&feature=youtu.be&t=433
 
@@ -41,14 +41,14 @@ Doppler Effect lessons and activities are common, but this DSPIRA lesson actuall
 
 ## 3. Understanding Celestial Coordinate Systems
 
-The next activities are to help the user get familiar with how we divide up the sky into different coordinate systems, and how we can use our location and knowledge of the coordinate systems to find our way around the sky for making observaations.
+The next activities are to help the user get familiar with how we divide up the sky into different coordinate systems, and how we can use our location and knowledge of the coordinate systems to find our way around the sky for making observations.
 
 ###### [Student Activity Document](https://docs.google.com/document/d/1hlc1SBIF0k_CGa8UhYB3Bi1jVJp1-mBKM7ouzOqZ1gY/edit?usp=sharing)
 
 ###### [Teacher Notes](https://docs.google.com/document/d/1JVFn5d4mhCN-fU2JmSMRD95g3N5xwSbFM94TUpAUe3k/edit?usp=sharing)
     
 The following are videos from Dr. Loren Anderson at West Virginia University's Astronomy department.  
-They are short clips from the his 2nd lecture given to the DSPIRA Teachers during July 2019.
+They are short clips from his 2nd lecture given to the DSPIRA Teachers during July 2019.
 
 ###### [Intro to Motion in the Sky](https://www.youtube.com/watch?v=wUNDoUoDrCg){: .button}
 
@@ -76,7 +76,7 @@ This activity is a nice introduction to using the Stellarium Web Online planetar
 
 If you are going to continue on with the DSPIRA Experience, then this is a great [**Introduction video to Radio Astronomy**](https://www.youtube.com/watch?v=-UrzmAa62ho) created by MIT students.
 
-If you want to start to understand the nature of Neutral Hydrogen and the 21-centimeter radio waves it gives off, you have go to this website.  [**Essentials of Radio Astronomy**](https://physicsopenlab.org/2020/09/08/milky-way-structure-detected-with-the-21-cm-neutral-hydrogen-emission/)
+If you want to start to understand the nature of Neutral Hydrogen and the 21-centimeter radio waves it gives off, you have to go to this website.  [**Essentials of Radio Astronomy**](https://physicsopenlab.org/2020/09/08/milky-way-structure-detected-with-the-21-cm-neutral-hydrogen-emission/)
 
 This site starts with some nice basic explanations, but then continues into some very in-depth considerations if you wish to continue.
 

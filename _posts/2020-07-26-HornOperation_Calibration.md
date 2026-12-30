@@ -33,7 +33,7 @@ categories: ['Telescope Operation']
 
    6. Point the telescope at open sky. Continue to re-direct it until you find a patch of sky that does not show any hydrogen peak near 1420.4 MHz. After doing so, switch to `Long Integration`.
 
-   7. Wait for the graph to settle to a steady display. Then switch the `Spectrum Display` to `Spectrum with Calibration`.  DO NOT MOVE THE TELESCOPE UNTIL THE SPECTRUM DISPLAYED HAS BEE CHANGED TO `Spectrum with calibration`.
+   7. Wait for the graph to settle to a steady display. Then switch the `Spectrum Display` to `Spectrum with Calibration`.  DO NOT MOVE THE TELESCOPE UNTIL THE SPECTRUM DISPLAYED HAS BEEN CHANGED TO `Spectrum with calibration`.
 
    8. The spectrometer is now calibrated, and the graph should now be showing only signals from the galaxy.
 
@@ -43,7 +43,7 @@ categories: ['Telescope Operation']
 
    * After completing a calibration, the baseline signal would theoretically be steady at approximately 10 K, which is the approximate temperature of empty space. However, in reality, the base level after calibration will drift up and down. This is due to several factors, but it is mostly due to the LNA because its temperature will fluctuate some over the span of a viewing session.
 
-   * The background level can actually go negative! No need to worry. Re-calibrating usually takes care of this and brings the base level back up to approximately 20 K. Also, the `y-min` value can be adjusted to negative values.
+   * The background level can actually go negative! No need to worry. Re-calibrating usually takes care of this and brings the base level back up to approximately 10 K. Also, the `y-min` value can be adjusted to negative values.
  
    * The value of the background level will not affect any peak positions or shapes.
 

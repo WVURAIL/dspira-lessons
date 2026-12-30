@@ -58,7 +58,7 @@ These are instructions for how to set up and run a 2 horn interferometer using a
         b. For horns with a baseline along the east-west direction, set them parallel to each other, pointing at the same spot in the sky (e.g. the sun when it transits). 
         c. Here are some tips:
             ▪ Sometime before doing interferometry, establish the N-S direction marking the shadow of a vertical pole when the sun transits.
-            ▪ If the horns are to be set up with an E-W baseline, use some sort of large compass or       -square to mark the E-W direction perpendicular to the N-S direction. A tape measure or string can be useful for doing this.
+            ▪ If the horns are to be set up with an E-W baseline, use some sort of large compass or square to mark the E-W direction perpendicular to the N-S direction. A tape measure or string can be useful for doing this.
    
    4. Setting up the electrical connections - REFER TO THE PHOTO ABOVE
 
@@ -84,7 +84,7 @@ These are instructions for how to set up and run a 2 horn interferometer using a
 
             ▪ On the canvas in the Interferometer_SimpleSpectrometer_Adding.grc program, open the Variable boxes described below; these are in the upper left side of the GNURadio canvas:
 
-                • Open the "prefix_hornA" Variable block (double-click it). For "Value" type the pathname to the subfolder that will be used to collect the spectrum of Horn A. This must be in quotes. In the example below horn A data is written to the sub-folder "magnitude_july21" that is in the subfolder "sun_july21" which is a subfolder of "interferometer_data", etc. This will be written in the prefix-hornA Variable box as: "/home/john/dspira_2021/interferometer_data/sun_july21/hornA_july21/"
+                • Open the "prefix_hornA" Variable block (double-click it). For "Value" type the pathname to the subfolder that will be used to collect the spectrum of Horn A. This must be in quotes. In the example below horn A data is written to the sub-folder "hornA_july21" that is in the subfolder "sun_july21" which is a subfolder of "interferometer_data", etc. This will be written in the prefix-hornA Variable box as: "/home/john/dspira_2021/interferometer_data/sun_july21/hornA_july21/"
 
                 • Set up similar file pathnames in the Variable blocks "prefix_hornB" and "prefix_adding".
 
@@ -108,7 +108,7 @@ These are instructions for how to set up and run a 2 horn interferometer using a
 
             ▪ On the canvas in the Interferometer_SimpleSpectrometer_Multiplying.grc program, open the Variable boxes described below; these are in the upper left side of the GNURadio canvas:
 
-                • Open the "prefix_mag" Variable block (double-click it). For "Value" type the pathname to the subfolder that will be used to collect the spectrum of Horn A. This must be in quotes. In the example below interference magnitude data is written to the sub-folder "magnitude_july21" that is in the subfolder "sun_july21" which is a subfolder of "interferometer_data", etc. This will be written in the prefix-mag Variable box as: "/home/john/dspira_2021/interferometer_data/sun_july21/magnitude_july21/"
+                • Open the "prefix_mag" Variable block (double-click it). For "Value" type the pathname to the subfolder that will be used to collect the interference magnitude. This must be in quotes. In the example below interference magnitude data is written to the sub-folder "magnitude_july21" that is in the subfolder "sun_july21" which is a subfolder of "interferometer_data", etc. This will be written in the prefix-mag Variable box as: "/home/john/dspira_2021/interferometer_data/sun_july21/magnitude_july21/"
 
                 • Set up similar file pathnames in the Variable blocks "prefix_phase", "prefix_hornA", and "prefix_hornB". 
 

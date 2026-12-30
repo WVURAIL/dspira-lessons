@@ -22,7 +22,7 @@ Raspberry Pi's are inexpensive and the more modern Pi's are powerful enough to k
 
 # Supported Raspberry Pi Devices
 
-*All devices must have RAM greater than 4GB*
+*All devices must have at least 4GB of RAM*
 1. Raspberry Pi 4 Model B
 2. Raspberry Pi 400
 
@@ -53,26 +53,26 @@ _Note_: The custom `gr-radio_astro` [software]({{ site.baseurl }}/gr_radio_astro
 ## Installing Ubuntu on Raspberry Pi
 ### Prerequisites
 
-1. Support Raspberry Pi
+1. Supported Raspberry Pi
 2. A microSD card (9GB minimum, 16GB recommended)
 3. A computer with a microSD card drive
-4. A micro USB-C power cable 
+4. A USB-C power cable 
 5. A monitor with an HDMI interface (Optionally for installing Ubuntu Server)
 6. A micro HDMI cable (Optionally for installing Ubuntu Server)
 7. A USB keyboard and mouse (Optionally for installing Ubuntu Server)
 
 [Instructions from Ubuntu to install the OS on the Raspberry Pi 4](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#1-overview){:target="_blank"}
 
-_NOTE_: Firstly, for Ubuntu desktop a monitor and mouse and keyboard is required. If you do not want to access the full desktop interface of ubuntu and only interact via command line interface you can install Ubuntu Server [instruction for Ubuntu server installation here](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#1-overview){:target="_blank"}. Secondly, Raspberry Pi is built on an ARM based architecture  any version of Ubuntu will not work. The OS has to specific to the Pi.
+_NOTE_: Firstly, for Ubuntu desktop a monitor and mouse and keyboard is required. If you do not want to access the full desktop interface of ubuntu and only interact via command line interface you can install Ubuntu Server [instruction for Ubuntu server installation here](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#1-overview){:target="_blank"}. Secondly, Raspberry Pi is built on an ARM based architecture  any version of Ubuntu will not work. The OS has to be specific to the Pi.
 
 ## Post OS Installation actions: 
 
 ### Interacting with the Raspberry Pi
 
-1. Using a moniter and mouse and keyboard like any other desktop. 
+1. Using a monitor and mouse and keyboard like any other desktop. 
 2. Using SSH:
    1. This method can be used on any machine with ssh server enabled.
-   2. Install X server on your computer. [VcXcrv](https://sourceforge.net/projects/vcxsrv/){:target="_blank"} on windows and [XQuartz](https://www.xquartz.org/){:target="_blank"} for macOS. 
+   2. Install X server on your computer. [VcXsrv](https://sourceforge.net/projects/vcxsrv/){:target="_blank"} on windows and [XQuartz](https://www.xquartz.org/){:target="_blank"} for macOS. 
    3. Power up the Raspberry Pi and connect your computer via ethernet cable
    4. First we need to determine the IP address of the raspberry PI: [How to determine Raspberry PI IP address](https://www.raspberrypi.org/documentation/remote-access/ip-address.md){:target="_blank"}
    5. If the determined IP address is `<IP address>` then in the terminal type `ssh -Y pi@<IP address>`

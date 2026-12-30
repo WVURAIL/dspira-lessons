@@ -53,7 +53,7 @@ Complete the following steps:
          - In a terminal window type `gnuradio-companion`
          - Open the *spectrometer_w_cal.grc* program as follows: 
             
-           `File --> Open --> gr-radio_astros --> examples --> DSPIRA --> *spectrometer_w_cal.grc* `
+           `File --> Open --> gr-radio_astro --> examples --> DSPIRA --> *spectrometer_w_cal.grc* `
          - Plug an Airspy radio, with the LNA attached, into the USB port. Run the program by hitting the start triangle ("execute the flowgraph") on the menu bar at top. If no errors occur, you are all set!  
    
 #### How to Update files from the gr-radio_astro gr38 Repository
@@ -95,7 +95,7 @@ Complete the following steps:
    3. Open the new version of `spectrometer_w_cal.grc` from the folder `/gr-radio_astro/examples/`
             
       - under `File` select `Open`; 
-      - Navigate to the` gr-radio_astro` folder.
+      - Navigate to the `gr-radio_astro` folder.
       - Under `examples` open `DSPIRA`; then select `spectrometer_w_cal.grc`.
 
    4. Connect an Airspy SDR to a USB port, and start the program running (Hit the black triangle at the top middle ribbon bar.)

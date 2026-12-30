@@ -34,7 +34,7 @@ Installing the Ubuntu OS on a Windows computer will require you to partition the
 
    3. In the Disk Management window, right click on *OS (C:)* and select the *Shrink Volume* option in order to reduce the partition size.
 
-   4. Wait for the system to query partition size data; then enter the desired amount of space you want to shrink, and hit in the *Shrink* button. The amount chosen to shrink will be the amount that will be allotted to Ubuntu. This should be an absolute minimum of 50 GB; we recommend at least 100 GB.
+   4. Wait for the system to query partition size data; then enter the desired amount of space you want to shrink, and hit the *Shrink* button. The amount chosen to shrink will be the amount that will be allotted to Ubuntu. This should be an absolute minimum of 50 GB; we recommend at least 100 GB.
       
    After the shrink process completes, a new unallocated space will be present in your drive. We’ll use this free space to install Ubuntu alongside Windows, as described below. 
 
