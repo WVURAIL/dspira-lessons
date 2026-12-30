@@ -15,13 +15,12 @@ categories: ['Gnuradio', 'Raspberry Pi']
 ***
 *The text of the pdf is below*
 
-This document describes the Operating System provided by our research group for Raspberry Pis computers configured for Science Aficionado Radio Astronomy.    The Operating System (OS) is courtesy of nearly countless volunteers in the Raspberry Pi Foundation, the Ubuntu Organization, the GnuRadio Collaboration and the folks at SDRplay.  The GnuRadio Collaboration made home radio astronomy possible, thanks to their free software for digital signal processing.   The community of volunteers have been very helpful in creating a fun to use package for learning the fundamentals of modern communications.    The SDRplay company put together the basis of the OS package including GnuRadio, in order to ease testing of their RSP1A for numerous applications.
+This document describes the Operating System provided by our research group for Raspberry Pi computers configured for Science Aficionado Radio Astronomy.    The Operating System (OS) is courtesy of nearly countless volunteers in the Raspberry Pi Foundation, the Ubuntu Organization, the GnuRadio Collaboration and the folks at SDRplay.  The GnuRadio Collaboration made home radio astronomy possible, thanks to their free software for digital signal processing.   The community of volunteers have been very helpful in creating a fun to use package for learning the fundamentals of modern communications.    The SDRplay company put together the basis of the OS package including GnuRadio, in order to ease testing of their RSP1A for numerous applications.
 
 The notes here describe only my additions and some hints on setting up networks of radio telescopes, with precise time (hopefully with time tags correct to roughly a microsecond).
 Purpose
 The goal of this project is to enable everyone to discover that our Milky Way Galaxy surrounds us and is visible day and night, with your own home-built radio telescope.    Figure 1 (below) shows our location in the Milky Way and some calibrated observations, like those you will make.  There are several steps involved to get to this point. This document is intended to get you to this level of observations in about a week's work, after you’ve gathered/constructed all the parts.
-   
-   The goal of this project is to enable everyone to discover that our Milky Way Galaxy surrounds us and is visible day and night, with your own home-built radio telescope.    Figure 1 (below) shows our location in the Milky Way and some calibrated observations, like those you will make.  There are several steps involved to get to this point. This document is intended to get you to this level of observations in about a week's work, after you’ve gathered/constructed all the parts.
+
 
 After you accomplish your first observations, the universe is yours to explore.  There is virtually no limit to what you can discover with your radio telescopes, if you choose to expand the basic telescope with your own additions.
 
@@ -37,7 +36,7 @@ Figure 2: Left is the horn.   At right is the side view of the horn and the comp
 
 More detail on the components of the computer system and amplifiers is given in the Appendix.
 Software Defined Radio
-A Software Defined Radio (SDR) is an electronic device that includes amplifiers and a high speed sampler that measures the incoming signal millions of times a second.   The prices of these fantastic devices have dropped dramatically.   This document is targeted towards the minimum cost radio telescope and for that system the SDR to use is the $38 NeSDR,.  Figure 3, at right, shows two SDRs attached to one Raspberry Pi computer.  Only one SDR is needed.  The devices are about 2 cm square and 5 cm long.
+A Software Defined Radio (SDR) is an electronic device that includes amplifiers and a high speed sampler that measures the incoming signal millions of times a second.   The prices of these fantastic devices have dropped dramatically.   This document is targeted towards the minimum cost radio telescope and for that system the SDR to use is the $38 NeSDR.  Figure 3, at right, shows two SDRs attached to one Raspberry Pi computer.  Only one SDR is needed.  The devices are about 2 cm square and 5 cm long.
 
 Figure 3:  Two low cost SDRs attached to a Raspberry Pi computer.
 
@@ -96,7 +95,7 @@ ipconfig
 On a mac or linux system type: 
 ifconfig
 
-Lots of info will be printed. To find your network, look for the four numbers following the word inet.   In my case they are inet 192.168.1.99.   Yours will be different.  On the Pi you want to change the first Pi numbers to match the three numbers in the 192.168.1 part.  To update the Pi IP address you need to be a “super user root”.  To do this on the Pi, click the terminal button on top.  When the terminal appears  type:
+Lots of info will be printed. To find your network, look for the four numbers following the word inet.   In my case they are inet 192.168.1.99.   Yours will be different.  On the Pi you want to change the first three Pi numbers to match the three numbers in the 192.168.1 part.  To update the Pi IP address you need to be a “super user root”.  To do this on the Pi, click the terminal button on top.  When the terminal appears  type:
 sudo su
 
 You are now “root”. Then edit the file dhcpcd.conf in the /etc/ the directory.  To do this type: 
@@ -110,7 +109,7 @@ Change the first three numbers to match your home computer router numbers.   Pic
 Then you need to reboot to have this take effect.  Type:
 shutdown -r now
 Starting Radio Astronomy
-Now you can begin Radio Astronomy observations.  The SDRplay folkes created a list of things to try after the Pi starts up.   Much of this has to do with SDRplay documentation.   I’ve added some radio astronomy programs at the end of their long list.    
+Now you can begin Radio Astronomy observations.  The SDRplay folks created a list of things to try after the Pi starts up.   Much of this has to do with SDRplay documentation.   I’ve added some radio astronomy programs at the end of their long list.    
 
 Alternatively, you can use a terminal to type commands.  This is the old fashioned way of running a computer.  ( I’m old fashioned.)   If you have amplifiers and an NeSDR attached, you need only type two commands:
 cd examples
@@ -124,7 +123,7 @@ After starting the python program, a graphical user interface appears and lots o
 
 Figure 5:  Raw Radio Observations of the Sky.
 First Observations
-When you’ve completed the horn construction, you’ll need to first look at the ground to calibration the observations.  The calibration consists of two observations.  The Hot load is the ground, which has a temperature of about 280 Kelvin.   You will need to set the elevation to -90 degrees and set the Record mode to “Average”.   What about a minute.  Set the Observing mode to “Hot/Cold”, then change the record mode to “Save” to save the Hot load observation.   A red line will appear where the average line was.   Set the observing mode back to “Survey” and then set the recording mode to “WAIT”.
+When you’ve completed the horn construction, you’ll need to first look at the ground to calibrate the observations.  The calibration consists of two observations.  The Hot load is the ground, which has a temperature of about 280 Kelvin.   You will need to set the elevation to -90 degrees and set the Record mode to “Average”.   Wait about a minute.  Set the Observing mode to “Hot/Cold”, then change the record mode to “Save” to save the Hot load observation.   A red line will appear where the average line was.   Set the observing mode back to “Survey” and then set the recording mode to “WAIT”.
 
 The empty sky is very cold, only about 10 Kelvin (-440 F, -260 C).
 
@@ -148,11 +147,11 @@ It is our intention that everyone can become a Science Aficionado, by joining a 
 
 Each Aficionado can make a unique contribution, because the flashes extend only a hundred meters on a side, so unless a radio telescope is at that location, the event is missed.
 
-The Raspberry Pi 4 designs have been tested with Event capture. The test was performed by feeding a 1 Pulse-Per-Second (1PPS) output from a GPS receiver into a NooElec Neutral Hydrogen amplifier. The early, barebones, version of this amplifier has a control port which is intended to be used for calibration.  When the control signal is high, the input is grounding, causing a power change.   The 1PPS is a few millions of a second long (a few microseconds).  These pulses show up as flashing radio signals in the data stream.   These flashes occur with great timing precision, enabling tests of the timing accuracy of the event captures software.  
+The Raspberry Pi 4 designs have been tested with Event capture. The test was performed by feeding a 1 Pulse-Per-Second (1PPS) output from a GPS receiver into a NooElec Neutral Hydrogen amplifier. The early, barebones, version of this amplifier has a control port which is intended to be used for calibration.  When the control signal is high, the input is grounded, causing a power change.   The 1PPS is a few millionths of a second long (a few microseconds).  These pulses show up as flashing radio signals in the data stream.   These flashes occur with great timing precision, enabling tests of the timing accuracy of the event captures software.  
 
-The event detection python programs have names beginning with “NsfDetect??.py.   The last two characters are the sampler clock rate.   For example the SDRplay design, sampling at 9MHz has “NsfDetect90.py”.  When running on a Raspberry Pi 4 the design has been tested, and is found to capture all 600 1 PPS pulses in 10 minutes.   
+The event detection python programs have names beginning with “NsfDetect??.py”.   The last two characters are the sampler clock rate.   For example the SDRplay design, sampling at 9MHz has “NsfDetect90.py”.  When running on a Raspberry Pi 4 the design has been tested, and is found to capture all 600 1 PPS pulses in 10 minutes.   
 
-The Raspberry Pi 3 computers are slower and only designs working at less than 3 MHz less are able to accurately capture events without losing many samples.   In a 10 minute test, with a Raspberry Pi 3, running with an Airspy-mini sampling at 3.0 MHz sampling, is able to gather about 75% (484 out of 600) 1 PPS samples.   With the Raspberry Pi 4 and an RTL-SDR Dongle, sampling at 2.4 MHz, in a 10 minute sampling of 1 PPS events, all 600 events were detected.
+The Raspberry Pi 3 computers are slower and only designs working at 3 MHz or less are able to accurately capture events without losing many samples.   In a 10 minute test, with a Raspberry Pi 3, running with an Airspy-mini sampling at 3.0 MHz sampling, is able to gather about 75% (484 out of 600) 1 PPS samples.   With the Raspberry Pi 4 and an RTL-SDR Dongle, sampling at 2.4 MHz, in a 10 minute sampling of 1 PPS events, all 600 events were detected.
 
 The event detection system is still under development and collaborators are welcomed.
 Summary
@@ -177,12 +176,12 @@ Below we describe a system that places all computing components inside a waterti
 
 My current favorite system includes only one GPIO Labs Neutral hydrogen amplifier, a SDRPlay RSP1A, the GPS hat, a Power Over Ethernet “hat” with fan (not a splitter), a bias-tee and Raspberry Pi 4 with metal standoffs.     The computer and amplifier are connected directly to the horn in metal boxes. The assembly of these components will also be described elsewhere.
 
-To test proper operations, the 50 Ohm Load is also needed.  This 50 Ohm noise source input provides power than all the power the horn will collect from the sky!
+To test proper operations, the 50 Ohm Load is also needed.  This 50 Ohm noise source input provides more power than all the power the horn will collect from the sky!
 
 You can certainly improve on these designs.  Give one a try, then improve your telescope.
 
 
-Appendix Figure 1: Telescope Observing system, including a Raspberry PI 4, an AIRSPY Mini and two GPIO Labs Neutral Hydrogen amplifiers with input bias tees.   The power is fed to the amplifiers on the same coaxial cables as the radio frequency signals.   The AIRSPY provides power to the one amplifier and the bias tee powers the other amplifier.   The GPS “hat” comes with the bulkhead cable to allow weather proofing.   The power comes into the box on the Ethernet cable.  The first LNA should be mounted in a weatherproof metal box on the horn..
+Appendix Figure 1: Telescope Observing system, including a Raspberry PI 4, an AIRSPY Mini and two GPIO Labs Neutral Hydrogen amplifiers with input bias tees.   The power is fed to the amplifiers on the same coaxial cables as the radio frequency signals.   The AIRSPY provides power to the one amplifier and the bias tee powers the other amplifier.   The GPS “hat” comes with the bulkhead cable to allow weather proofing.   The power comes into the box on the Ethernet cable.  The first LNA should be mounted in a weatherproof metal box on the horn.
 The input of the first LNA is the SMA bulkhead connector with a 5 cm silver wire soldered on.  This is the only soldering needed for this project.   
 
 
