@@ -38,13 +38,13 @@ https://youtu.be/IFm9_-f6lvQ
 
 ### Drilling the Feedthrough Hole
 
-A hole needs to be drilled in the paint thinner can for the feedthrough antenna. The hole is 1/4 of an inch in diameter and is located 5.25cm from the edge of the top of the paint thinner can \(the uncut side\) and 3.25 inches from the side \(the centerline of the can\). You should also place a snuggly fitting wooden support block in the can under the spot where the hole is to be drilled. This will insure a clean, smooth, and circular hole. Click on the video link to watch a demonstration of drilling the feedthrough hole.
+A hole needs to be drilled in the paint thinner can for the feedthrough antenna. The hole is 1/4 of an inch in diameter and is located 5.25cm from the edge of the top of the paint thinner can \(the uncut side\) and 3.25 inches from the side \(the centerline of the can\). You should also place a snugly fitting wooden support block in the can under the spot where the hole is to be drilled. This will ensure a clean, smooth, and circular hole. Click on the video link to watch a demonstration of drilling the feedthrough hole.
 
 https://youtu.be/nOl8OJEHZHQ
 
 ### Taping the Spout
 
-You should tape the spout opening of the can before attaching the feedthrough antenna. You will need two 2 inches long pieces of aluminum tape to cover the outside and inside of the spout. This is assuming that the roll of aluminum tape is 1.5 inches wide. Do your best to keep the tape smooth and flush with the edges of the spout. Click on the video link to watch a demonstration of taping the spout.
+You should tape the spout opening of the can before attaching the feedthrough antenna. You will need two 2 inch long pieces of aluminum tape to cover the outside and inside of the spout. This is assuming that the roll of aluminum tape is 1.5 inches wide. Do your best to keep the tape smooth and flush with the edges of the spout. Click on the video link to watch a demonstration of taping the spout.
 
 https://youtu.be/t-MNZw7UhMI
 

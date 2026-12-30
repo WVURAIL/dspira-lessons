@@ -31,7 +31,7 @@ A list of the components that are needed to build and operate a horn radio teles
 
       * computer with a Linux (Ubuntu) operating system
 
-         + install Gnuradio 3.8
+         + install Gnuradio 3.10
 
          + install the program *spectrometer_w_cal.grc* from the Github repository gr-radio_astro
 

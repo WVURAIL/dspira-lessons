@@ -44,7 +44,7 @@ categories: ['Astronomy', 'Horn Operation']
         
         - Understanding Coordinate Systems 
         
-    + The teacher should be familiar with the implications of red-shifted and blue-shifted signals, and understand that the general trend of blue-shifted peaks from quadrant II and red-shifted peaks from quadrant III imply that the galaxy rotates in a CW sense in reference to standard galactic coordinates.
+    + The teacher should be familiar with the implications of red-shifted and blue-shifted signals, and understand that the general trend of blue-shifted peaks from quadrant II and red-shifted peaks from quadrant III implies that the galaxy rotates in a CW sense in reference to standard galactic coordinates.
 
     + The teacher should be familiar with the tangent method and how the motion of an object toward the sun along a tangent is related to the galactic distances and angles involved. See the Teacher Notes under Part 2: Galactic Quadrant I Observation.
 
@@ -58,7 +58,7 @@ categories: ['Astronomy', 'Horn Operation']
        
  **PART I** The students collect spectra at different galactic longitudes along the galactic plane in quadrants II and III.
      
-   a. The student analyze the spectra to determine the relative velocity of the detected hydrogen.
+   a. The students analyze the spectra to determine the relative velocity of the detected hydrogen.
     
    b. The students determine that the galaxy is rotating.
     
@@ -73,9 +73,9 @@ categories: ['Astronomy', 'Horn Operation']
 
 ### Intro Activities for Radio Astronomy
 
-OBJECTIVE: These activities allow this *Velocity Curve of the MWG* module be able to stand alone from start to finish. There is also some overlap with the *Basic Observational Tools* module. These basic activities will bring fuller understanding to creating the galactic velocity curve.
+OBJECTIVE: These activities allow this *Velocity Curve of the MWG* module to be able to stand alone from start to finish. There is also some overlap with the *Basic Observational Tools* module. These basic activities will bring fuller understanding to creating the galactic velocity curve.
 
-*Teacher Notes*  Since there is an activity with "discovering" what the horn telescope can do, it is suggested to assign all 4 activities so that students can be busy while other small groups are working with the scope(s) your have set up. (Most teachers very likely with have only one telescope.)
+*Teacher Notes*  Since there is an activity with "discovering" what the horn telescope can do, it is suggested to assign all 4 activities so that students can be busy while other small groups are working with the scope(s) you have set up. (Most teachers very likely will have only one telescope.)
 
 * [Introduction to Horn Telescope](https://WVURAIL.org/dspira-lessons/FilesUploaded/VelocityCurve_HornIntro.pdf){: .button}
    

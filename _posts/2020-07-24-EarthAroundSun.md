@@ -6,10 +6,10 @@ summary:  This is a multi-activity lesson leading towards measuring the Speed of
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Astronomy'] 
 ---
-This is a fairly intense sequence of activities for High School+ level students with the goal of eventually taking measurements with the DSPIRA Radio Horn Telescope to determine the Earths Speed around the Sun. The reference point to measure this speed with be the Center of the Galaxy (GC).   
+This is a fairly intense sequence of activities for High School+ level students with the goal of eventually taking measurements with the DSPIRA Radio Horn Telescope to determine the Earth's Speed around the Sun. The reference point to measure this speed will be the Center of the Galaxy (GC).   
 ### Click here for a complete document of [Teacher's Notes](https://docs.google.com/document/d/10zVMqpykbRbOjKvXGvWoZxYcacZ31Ay5AIp2mx70VOk/edit?usp=sharing) for this whole activity sequence
 
-There are (up to) 6 activities to get to using the Horn Telescope 
+There are (up to) 7 activities to get to using the Horn Telescope 
 
 
 **_Activity List_**
@@ -27,7 +27,7 @@ There are (up to) 6 activities to get to using the Horn Telescope
 ######   >To get to the activity files, click here [How Fast Are We Moving?](http://wvurail.org/dspira-lessons/HowFastAreWeMoving)   
    
 ## 2. Modeling Earth's Motion around the Sun    
-The Earth will be modeled as moving in a circle around the Sun.  The direction to the Center of the Galaxy(GC) is also included becuase it will eventually be needed for the 
+The Earth will be modeled as moving in a circle around the Sun.  The direction to the Center of the Galaxy(GC) is also included because it will eventually be needed for the 
    measurements.  Since the amount of the Earth's motion towards the GC is eventually needed for Doppler considerations, a graphical approach to velocity vector components is 
    used here.  
 ###### > Click here for Student Activity [Document](https://docs.google.com/document/d/1__n0TklTs-efhsMBp2iGLFbOOSoBRgllJImWqw3vCNQ/edit?usp=sharing)    
@@ -36,7 +36,7 @@ The Earth will be modeled as moving in a circle around the Sun.  The direction t
 ###### > [Teacher Hint](https://www.youtube.com/watch?v=ke65AuJ-j7I&feature=youtu.be) Video for Activity 
 
 ## 3. Earth's Motion with respect to the Galactic Center 
-The Earth's Orbit Model generated in the last activity is fine, but the Day #'s in the activity need to be tagged to an actual calandar date.  This activity uses the online 
+The Earth's Orbit Model generated in the last activity is fine, but the Day #'s in the activity need to be tagged to an actual calendar date.  This activity uses the online 
 planetarium program [Stellarium Web Online](https://stellarium-web.org/) to help connect the calendar to the student's model they created.   
 
 ###### > Click here for Student Activity [Document](https://docs.google.com/document/d/16ibpadOhBioZqrvxWpdrwJ1S6iNAwi7YaRW_QoM-CVI/edit?usp=sharing) 
@@ -67,14 +67,14 @@ The following video shows an example of how to analyze the Spectrum in the manne
 There has been a long sequence of activities that brings a class to this point.  This is actually a quick activity to direct the students to take all the work they have done so far and put it into one Conclusion/Final Comparison chart.  
 
 ###### > Click here for Student Activity [Document](https://drive.google.com/file/d/1Xum-03ijXDn8iplFXZ7dhKvmLEAxcuZu/view?usp=sharing)   
-If each student truly has done their own work throuhg this process, they will all have slightly different values (for the skew between velocity of model and actual data)  
+If each student truly has done their own work through this process, they will all have slightly different values (for the skew between velocity of model and actual data)  
 This is an opportunity to gather the whole class data and discuss the results.  Here is a spreadsheet that a teacher can open, then make a copy that they can allow the students to share and enter the data.  Their data on the spreadsheet has typically yielded a nice histogram.  This allows the students, and you the teacher, to quickly assess how an individual student's results compare to the rest of the class.  There is an example worksheet (lower tabs) to look at once the spreadsheet is open.
 
 ###### > Click here [Class Data Spreadsheet](https://docs.google.com/spreadsheets/d/1mQxOA6Tcwsas5Y0UEpoiRx85zhIqMMff7jumb62Mfno/edit?usp=sharing) 
 
 ## 7. Students Gathering Data 
 
-If you have a DSPIRA Radio Horn Telescope and the electronic means to use it, then there is an opportunity to have the students gather actual data from the Center of the Galaxy and run their own spectrum through the same set of analysis that was done in this activity sequence (namely, acitivities 2, 5, and 6)  
+If you have a DSPIRA Radio Horn Telescope and the electronic means to use it, then there is an opportunity to have the students gather actual data from the Center of the Galaxy and run their own spectrum through the same set of analysis that was done in this activity sequence (namely, activities 2, 5, and 6)  
 
 ![Students Observing the Galactic Center with a Radio Horn](/dspira-lessons/images/Students_Obs_GC.png)  
 <img src="/dspira-lessons/images/Students_Obs_GC.png" width="324" height="324">

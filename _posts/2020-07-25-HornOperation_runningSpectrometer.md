@@ -11,7 +11,7 @@ The video shown [here](https://youtu.be/50B2Uv-SoDY) explains the features in th
 
 #### Before Starting The Program
 
-The video [here](https://youtu.be/Oo28QCEZe_g) explains how set up the horn and make adjustments to the user-defined settings referred to below.
+The video [here](https://youtu.be/Oo28QCEZe_g) explains how to set up the horn and make adjustments to the user-defined settings referred to below.
 
    * Check the user-defined settings illustrated below. These are the `Variable` blocks in the upper right corner of the Gnuradio canvas.
 
@@ -35,12 +35,12 @@ The video [here](https://youtu.be/Oo28QCEZe_g) explains how set up the horn and 
 
             EXAMPLE:
             
-            Parent folder: `home/Jansky/radio_astronomy`
+            Parent folder: `/home/Jansky/radio_astronomy`
             
             data folder name: `horn_data_2020`
 
             Value to put into the `prefix` variable box:   
-	    "home/Jansky/radio_astronomy/horn_data_2020/"
+	    "/home/Jansky/radio_astronomy/horn_data_2020/"
 	    (Include the quotes)
 
    * CAUTION: If you run the program on a laptop without the power cord plugged in, the computer may go into a sleep mode and stop running the program, depending on the length of the run. Change the power settings on your computer so that it never suspends or goes to sleep.
@@ -79,11 +79,11 @@ The video [here](https://youtu.be/Oo28QCEZe_g) explains how set up the horn and 
    * Data File Format:
       - The .csv format is a .txt data file that can be opened in any spreadsheet.
 
-      - When opened in a spreadsheet, the data will appear in 2 columns. The first columns contains the frequency, in MHz, from 1414 MHz to 1424 MHz. The second column is the signal.
+      - When opened in a spreadsheet, the data will appear in 2 columns. The first column contains the frequency, in MHz, from 1414 MHz to 1424 MHz. The second column is the signal.
 
       - A graph of Signal vs. Frequency can easily be created after opening a file in a spreadsheet.
 
-      - The file name has a format that contains the date, time, location, azimuth, and elevation, with “_spectrum” at the end. The location, azimuth, and elevation are recorded with the values in the corresponding fields on the spectrometer inferface screen.
+      - The file name has a format that contains the date, time, location, azimuth, and elevation, with “_spectrum” at the end. The location, azimuth, and elevation are recorded with the values in the corresponding fields on the spectrometer interface screen.
 
-      - As an example, the filename `2020-07-15_Morgantown_200_30_spectrum.csv`  contains data that was collected on July 15, 2020 in Morgantown with the telescope pointed at an azimuth of 200 degrees and an elevation of 30 degrees.
+      - As an example, the filename `2020-07-15_12.30.00.0_Morgantown_200_30_spectrum.csv`  contains data that was collected on July 15, 2020 in Morgantown with the telescope pointed at an azimuth of 200 degrees and an elevation of 30 degrees.
     

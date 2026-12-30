@@ -7,7 +7,7 @@ tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Telescope Software Setup']
 ---
 
-This will install the spectrometer program *spectrometer_w_cal.grc* as well as other useful radio astronomy GNURadio programs from the *gr_radio_astro* repository in GitHub.
+This will install the spectrometer program *spectrometer_w_cal.grc* as well as other useful radio astronomy GNURadio programs from the *gr-radio_astro* repository in GitHub.
 
 **NOTE:** The instructions on this page will install files for Ubuntu 22.04. If you are using Ubuntu 20.04 LTS, click [here](https://wvurail.org//dspira-lessons/gr_radio_astro_Installation_Ubuntu20) for the installation.
 
@@ -43,11 +43,11 @@ Complete the following steps:
    * In a terminal window type `gnuradio-companion`
    * Open the *spectrometer_w_cal.grc* program as follows from the File menu:
             
-           File --> Open --> gr-radio_astros --> examples --> DSPIRA --> *spectrometer_w_cal.grc*
+           File --> Open --> gr-radio_astro --> examples --> DSPIRA --> *spectrometer_w_cal.grc*
    
       * Plug an Airspy radio, with the LNA attached, into the USB port. Run the program by hitting the start triangle ("execute the flowgraph") on the menu bar at top. If no errors occur, you are all set!
 
-Occasionally the files in gr_radio_astro may change. Complete the following to update these files.
+Occasionally the files in gr-radio_astro may change. Complete the following to update these files.
 
 #### How to Update files from the gr-radio_astro Repository
 
@@ -84,7 +84,7 @@ Occasionally the files in gr_radio_astro may change. Complete the following to u
    3. Open the new version of `spectrometer_w_cal.grc` from the folder `/gr-radio_astro/examples/DSPIRA/`
             
       - under `File` select `Open`; 
-      - Navigate to the` gr-radio_astro` folder.
+      - Navigate to the `gr-radio_astro` folder.
       - Under `examples` open `DSPIRA`; then select `spectrometer_w_cal.grc`.
 
    4. Connect an Airspy SDR to a USB port, and start the program running (Hit the black triangle at the top middle ribbon bar.)

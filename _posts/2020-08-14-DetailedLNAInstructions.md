@@ -15,7 +15,7 @@ categories: ['Horn Construction']
 ### Second: Assemble a Soldering Station  
 
 1. Get a soldering iron and a hot air gun that have temperature controls. The cheap hobby soldering iron will not do. You should set the operating temperature of the soldering iron and hot air gun to 350°C.  
-2. Get a soldering stand. It should consist of a magnifying glass, a light, moveable helping hands, a cleaning sponge, fine tip twezzers, and a cleaning mesh.  
+2. Get a soldering stand. It should consist of a magnifying glass, a light, moveable helping hands, a cleaning sponge, fine tip tweezers, and a cleaning mesh.  
 3. Get a spool of solder. Most solders are a mixture of tin and lead. There are also solders made up of tin and silver, but they melt at a higher temperature and are much harder to use. Solder also comes in different thicknesses or diameters. A thickness of 0.025 inches is a good size for the soldering you'll be doing.  
 4. The following is a picture of a typical soldering station. It is also called a rework station. The setup shown was purchased from Amazon for about $100. You can also go online and search for soldering irons, hot air guns, rework stations, and soldering stations.   
      
@@ -51,7 +51,7 @@ https://youtu.be/9CNtz4u5we0
 
 ### Soldering a Transistor
 
-There are three different types of transistors to be soldered onto the circuit board. Each one has its own difficulties in soldering onto the circuit board. You sould watch each of the following videos before soldering to determine the orientation of each transistor.
+There are three different types of transistors to be soldered onto the circuit board. Each one has its own difficulties in soldering onto the circuit board. You should watch each of the following videos before soldering to determine the orientation of each transistor.
 
 #### Transistors U1 & U3
 

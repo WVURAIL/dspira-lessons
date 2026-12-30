@@ -12,7 +12,7 @@ The default source block settings in the `spectrometer_w_cal.grc` GNURadio progr
 
 Options:
 
-+ The [Airspy Mini](https://airspy.com/airspy-r2)
++ The [Airspy Mini](https://airspy.com/airspy-mini/)
 
     - Source block: the `osmocom Source` block is used; the "Device Arguments" are the same as for the Airspy R2. So no changes are needed in this block.
 
@@ -22,7 +22,7 @@ Options:
 
 + RTL-SDR
 
-    - Source block: Change the "Device Argument" to: rtl=0, bias=1, pack=0, as shown:
+    - Source block: Change the "Device Argument" to: rtl=0,bias=1, as shown:
 
     <img align="center" width="300" height="385" src="/dspira-lessons/images/RTL_SDR_source.png">
 
@@ -46,7 +46,7 @@ Options:
 
         <img src="/dspira-lessons/images/Lime_channelA.png" align="center" width="500px"/>
         
-    - `samp_rate Variable` block: The Lime SDR can use a 10 MHz samp_rate; so no change is needed in this block.sta
+    - `samp_rate Variable` block: The Lime SDR can use a 10 MHz samp_rate; so no change is needed in this block.
 
     - Install gr-limesdr - software needed for the Lime SDR block to run in GNURadio.
 
