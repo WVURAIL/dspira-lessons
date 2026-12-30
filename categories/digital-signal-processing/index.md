@@ -7,7 +7,7 @@ category: Digital Signal Processing
 
 **A. Introduction to GNURadio and Some Basic DSP**
 
-* These are the lessons that appear on the [Build a Simple Spectrometer](https://wvurail.org//dspira-lessons/Simple_Spectrometer) page.
+* These are the lessons that appear on the [Build a Simple Spectrometer](https://wvurail.org/dspira-lessons/Simple_Spectrometer) page.
 
     - [Lesson 1](https://wvurail.org/dspira-lessons/FilesUploaded/Gnuradio_Lesson1_simpleWaveform.pdf) - Introduction to GNURadio basics.
     - [Lesson 2](https://wvurail.org/dspira-lessons/FilesUploaded/Gnuradio_Lesson2_MultipleSources.pdf) - Learning more GNURadio tools building a multiple waveform source.
