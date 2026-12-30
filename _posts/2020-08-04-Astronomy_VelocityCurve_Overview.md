@@ -46,7 +46,7 @@ categories: ['Astronomy', 'Horn Operation']
         
     + The teacher should be familiar with the implications of red-shifted and blue-shifted signals, and understand that the general trend of blue-shifted peaks from quadrant II and red-shifted peaks from quadrant III implies that the galaxy rotates in a CW sense in reference to standard galactic coordinates.
 
-    + The teacher should be familiar with the tangent method and how the motion of an object toward the sun along a tangent is related to the galactic distances and angles involved. See the Teacher Notes under Part 2: Galactic Quadrant I Observation.
+    + The teacher should be familiar with the tangent method and how the motion of an object away from the sun along a tangent is related to the galactic distances and angles involved. See the Teacher Notes under Part 2: Galactic Quadrant I Observation.
 
 - **Sequence of activities:** - The Teacher Notes for each part provide more details.
 

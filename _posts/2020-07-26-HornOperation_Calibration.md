@@ -25,7 +25,7 @@ categories: ['Telescope Operation']
 
    2. Switch the `Spectrum Display` to `Hot Calibration`.
 
-   3. Select the `Time Integration` to `Long Integration`.
+   3. Select the `Integration Time` to `Long Integration`.
 
    4. Watch the spectrum displayed. You may need to change the `ymax` value so that all of the signal is visible on the graph. Wait for the graph to settle to a steady display. Then switch the `Spectrum Display` to `Cold Calibration`. DO NOT MOVE THE TELESCOPE UNTIL THE SPECTRUM DISPLAYED HAS BEEN CHANGED TO `Cold calibration`.
 
