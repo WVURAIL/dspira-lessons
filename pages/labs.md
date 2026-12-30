@@ -7,7 +7,9 @@ layout: default
 ---
 
 
-# DSPIRA Assiciate Research Labs
+<a id="dspira-assiciate-research-labs"></a>
+
+# DSPIRA Associate Research Labs
 This space is for groups that use Radio Astronomy fundamentals and tools in classrooms and hobbyist groups and contribute to the DSPIRA project! 
 
 Email to add your group!
