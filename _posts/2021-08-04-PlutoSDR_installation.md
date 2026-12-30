@@ -51,7 +51,7 @@ Open a terminal window. Then type (or copy and paste) and enter the following:
 
 1. `sudo apt install bison flex cmake git libgmp-dev`
 
-2. `sudo apt install liborc-dev`
+2. `sudo apt install liborc-0.4-dev`
 
 
 **Build and install gr-iio from source:**

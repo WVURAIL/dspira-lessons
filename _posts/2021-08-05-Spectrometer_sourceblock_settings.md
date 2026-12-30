@@ -26,7 +26,7 @@ Options:
 
     <img align="center" width="300" height="385" src="/dspira-lessons/images/RTL_SDR_source.png">
 
-    - `samp_rate Variable` block: This block is in the upper left corner of the canvas in the `spectrometer_w_cal.grc` program next to the `Options` block. Open this block by double-clicking it. Change the "Value" to "2.4e6" (which is 2.4 MHz).
+    - `samp_rate Variable` block: This block is in the upper left corner of the canvas in the `spectrometer_w_cal.grc` program next to the `Options` block. Open this block by double-clicking it. Change the "Value" to "2.4e6" (which is 2.4 MHz). Also change the "Value" of the `freq Variable` block to "1420.5e6": with the default "1419e6" the recorded band stops at 1420.2 MHz and misses the hydrogen line at 1420.4 MHz.
 
     <img align="center" width="300" height="149" src="/dspira-lessons/images/RTL_SDR_samp_rate.png">
 
