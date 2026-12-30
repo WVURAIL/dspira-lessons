@@ -48,7 +48,7 @@ This image requires a minimum of 16GB of space on the SD card.
 
 1. Ubuntu for Raspberry Pi [Click here for more Info](https://ubuntu.com/raspberry-pi)
 
-_Note_: The custom `gr-radio_astro` [software]({{ site.baseurl }}/gr_radio_astro_Installation)  is now only supported for `GNURadio 3.8` only. The Raspberry Pi OS by default installs `GNURadio 3.7` which is not longer supported. 
+_Note_: The custom `gr-radio_astro` [software]({{ site.baseurl }}/gr_radio_astro_Installation)  is now supported for `GNURadio 3.8` only. The Raspberry Pi OS by default installs `GNURadio 3.7` which is no longer supported. 
 
 ## Installing Ubuntu on Raspberry Pi
 ### Prerequisites
@@ -87,5 +87,3 @@ _NOTE_: Firstly, for Ubuntu desktop a monitor and mouse and keyboard is required
 ### Installing `gr-radio_astro`: [Installing gr-radio_astro]({{ site.baseurl }}/gr_radio_astro_Installation){:target="_blank"} 
 
 Notes: run `volk_profile` after installing everything to make sure GNURadio is optimized to work on your device.
-
-. 

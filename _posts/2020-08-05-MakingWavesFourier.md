@@ -2,7 +2,7 @@
 layout: post
 date:   2020-08-05
 title: Making Waves with Fourier Series
-summary:  Students make complex waves by adding various sine cosine waves
+summary:  Students make complex waves by adding various sine and cosine waves
 tags: ['School-Teachers']
 categories: ['Digital Signal Processing'] 
 ---
