@@ -15,7 +15,7 @@ The options presented below include a brief description of the system requiremen
 
 1. [Download a fully operating image onto a flash drive that can be operated from most computer systems.](https://wvurail.org/dspira-lessons/Install_Ubuntu_spectrometer_onFlashdrive)
 
-    - Easiest for those who are the less experienced in working with computer system software.
+    - Easiest for those who are less experienced in working with computer system software.
 
     - Requires a computer and a 32 GB, 3.0 USB flash drive. 
 
@@ -27,7 +27,7 @@ The options presented below include a brief description of the system requiremen
 
         - Linux system, such as one running Ubuntu 20.04.
 
-        - The software needed is to complete the installation is free and easy to install.
+        - The software needed to complete the installation is free and easy to install.
 
     - Click [here](https://wvurail.org/dspira-lessons/Install_Ubuntu_spectrometer_onFlashdrive) for installation instructions.
     

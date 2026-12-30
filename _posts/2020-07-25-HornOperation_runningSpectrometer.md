@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2020-07-25
-title: Running the systemp_w_calibration.grc Program
+title: Running the spectrometer_w_cal.grc Program
 summary:  Instructions on how to use the spectrometer_w_cal.grc program in GNURadio
 tags: ['School-Teachers', 'Students', 'Hobbyists' ]
 categories: ['Telescope Operation'] 
@@ -60,7 +60,7 @@ The video [here](https://youtu.be/Oo28QCEZe_g) explains how to set up the horn a
    
       - **NOTE: When entering these values, you must hit ENTER after each entry in order for it to get recorded by the program.**
 
-      - These parameters are included in the title, as described in the *Saving a Spectrum to a Data File* section below. This is also demonstrated in [this video.](https://youtu.be/dWX0rRU99Z8).
+      - These parameters are included in the title, as described in the *Saving a Spectrum to a Data File* section below. This is also demonstrated in [this video](https://youtu.be/dWX0rRU99Z8).
 
    * The `Short Integration` option is good for quick observations and demonstrations. Switch to `Long Integration` for smoother data when a pointing is settled on and you are ready for a longer run.
 
